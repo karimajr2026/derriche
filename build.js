@@ -5,7 +5,7 @@ const path = require('path');
 
 const src = process.argv[2];
 const logo = process.argv[3];
-const out = path.join(__dirname, 'public');
+const out = path.join(__dirname, 'docs');
 const LOGO_BLOB = /\/_blob\/[0-9a-f]{32}/g;
 
 fs.mkdirSync(out, { recursive: true });

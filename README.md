@@ -4,9 +4,9 @@ Site statique de présentation des maquettes : accueil, page projet, fiche appar
 
 ## Contenu
 
-- `public/` : le site prêt à publier (servi tel quel par Vercel).
+- `docs/` : le site prêt à publier (servi tel quel par Vercel).
 - `dp-runtime.js` : petit moteur qui affiche les pages et gère les clics (langues, plan, onglets, simulateur).
-- `build.js` : régénère `public/` à partir des fichiers `.dc.html` de la planche de maquettes.
+- `build.js` : régénère `docs/` à partir des fichiers `.dc.html` de la planche de maquettes.
 
 ## Régénérer le site
 
