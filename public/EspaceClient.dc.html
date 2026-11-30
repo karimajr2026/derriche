@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace client · Derriche Promotion</title>
+<link rel="icon" href="logo.jpg">
+<script src="dp-runtime.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script type="text/x-dp-template">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F7F6F3}
+a{color:#8A6A1F}a:hover{color:#5A430E}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-sizing:border-box}
+.btn-main{background:#111111;color:#FFFFFF;box-shadow:0 8px 24px rgba(17,17,17,0.22), inset 0 1px 0 rgba(255,255,255,0.12)}.btn-main:hover{background:#2A2620;color:#FFFFFF}
+.btn-line{background:#FFFFFF;color:#111111;border:1px solid #E4E2DC}.btn-line:hover{background:#FAF9F6;color:#111111}
+.btn-gold{background:#C9A24A;color:#111111}.btn-gold:hover{background:#B38D36;color:#111111}
+.ph{display:flex;align-items:center;justify-content:center;background:#EEEDEA;color:#5E5C57;font-size:13px;text-align:center;padding:12px;box-sizing:border-box}
+.navlink{color:#5E5C57;text-decoration:none;font-size:14px;font-weight:500;padding:12px 2px}
+.navlink:hover{color:#111111}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:14px;color:#6B6964;margin:0}
+.eyebrow::before{content:"";width:32px;height:1px;background:#C9C6BE}
+.mono{font-family:'JetBrains Mono', ui-monospace, monospace}
+.card{background:#FFFFFF;border:1px solid #ECEAE5;border-radius:24px}
+.tab{min-height:44px;padding:0 18px;border-radius:12px;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:14px 20px;border-top:1px solid #F0EEEA;font-size:14px}
+.lang{min-height:44px;min-width:44px;border:0;border-radius:10px;background:transparent;cursor:pointer;font-size:13px;padding:0 8px}
+.lang:hover{background:#F2F1ED}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0 !important;font-weight:400 !important;line-height:1.3 !important}
+[dir=rtl] .mono{font-family:'IBM Plex Sans Arabic', ui-monospace, monospace}
+
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1px solid #E4E2DC;background:#FFFFFF;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
+.mmenu{display:none}
+.mlink{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 4px;border-bottom:1px solid #ECEAE5;color:#111111;text-decoration:none;font-size:18px;font-weight:400}
+.mlang{flex:1;min-height:44px;border-radius:12px;font-size:15px;font-weight:600;cursor:pointer}
+@media (max-width: 480px){
+  .brand-txt{display:none}
+}
+@media (max-width: 900px){
+  .nav-desk,.act-desk{display:none !important}
+  .burger{display:flex}
+  .mmenu{display:flex}
+  header.hd{flex-wrap:nowrap !important;justify-content:space-between;padding:6px 6px 6px 10px !important}
+  .hd-mid{display:none !important}
+  h1{font-size:40px !important;line-height:1.1 !important}
+  h2{font-size:30px !important;line-height:1.15 !important}
+  .hero{min-height:0 !important}
+  .hero-inner{padding:120px 20px 32px !important}
+  .sec{padding-top:64px !important;padding-bottom:64px !important}
+  .etage{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px !important}
+  .etage>span:first-child{grid-column:1/-1;width:auto !important}
+  .lot{min-width:0 !important}
+  .row{display:grid !important;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px !important;padding:12px 16px !important}
+  .row>span{min-width:0 !important;text-align:start !important}
+  .row>span:nth-child(2),.row>span:nth-child(4){justify-self:end;text-align:end !important}
+  .avatar{display:none !important}
+  .lang{min-width:38px !important;padding:0 4px !important}
+  .toolbar{width:100%;justify-content:space-between}
+}
+
+header.hd{background:transparent !important;border:0 !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;padding:0 !important;gap:10px !important}
+.chipz{background:rgba(255,255,255,0.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #ECEAE5;border-radius:16px;box-shadow:0 8px 24px rgba(17,17,17,0.08);box-sizing:border-box}
+</style>
+</helmet>
+<div dir="{{dir}}" lang="{{lang}}" style="font-family: {{font}}; color: #111111; width: 100%;">
+
+  <div style="position: sticky; top: 16px; z-index: 10; padding: 0 24px; height: 0;">
+    <header class="hd" style="max-width: 1160px; margin: 0 auto; background: rgba(255,255,255,0.86); backdrop-filter: blur(14px); border: 1px solid #ECEAE5; border-radius: 18px; box-shadow: 0 10px 30px rgba(17,17,17,0.08); padding: 8px 10px 8px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px;">
+      <a class="chipz" href="Main.dc.html" dir="ltr" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #111111; padding: 6px 16px 6px 6px; min-height: 54px;">
+        <img src="logo.jpg" alt="Logo Derriche Promotion" style="width: 40px; height: 40px; border-radius: 10px; object-fit: cover; display: block;">
+        <span class="brand-txt" style="font-size: 19px; font-weight: 500; letter-spacing: -0.01em; font-family: Inter, sans-serif;">Derriche<span style="color: #8A6A1F;">Promotion</span></span>
+      </a>
+      <span class="hd-mid" style="flex: 1 1 200px; display: flex;"><span class="chipz" style="font-size: 14px; color: #6B6964; padding: 0 18px; min-height: 54px; display: flex; align-items: center;">{{t.espace}}</span></span>
+      <div style="display: flex; align-items: center; gap: 6px;">
+        <div class="chipz" role="group" aria-label="{{t.langAria}}" dir="ltr" style="display: flex; gap: 2px; padding: 4px; min-height: 54px; align-items: center;">
+          <sc-for list="{{ langs }}" as="lg" hint-placeholder-count="3">
+            <button type="button" class="lang" lang="{{lg.code}}" aria-pressed="{{lg.on}}" onClick="{{ lg.pick }}" style="color: {{lg.fg}}; font-weight: {{lg.fw}}; font-family: {{lg.font}}; box-shadow: {{lg.ring}};">{{lg.label}}</button>
+          </sc-for>
+        </div>
+        <span class="avatar" style="width: 40px; height: 40px; border-radius: 20px; background: #111111; color: #D9B865; display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 600;" aria-hidden="true">[P]</span>
+        <a class="navlink chipz" href="Main.dc.html" aria-label="{{t.deconnexion}}" style="width: 54px; height: 54px; padding: 0; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg></a>
+      </div>
+    </header>
+  </div>
+
+  <section aria-labelledby="ec-titre" style="max-width: 1160px; margin: 0 auto; padding: 128px 24px 0; display: flex; flex-direction: column; gap: 12px;">
+    <p class="eyebrow">{{t.monLogement}}</p>
+    <h1 id="ec-titre" style="margin: 0; font-size: 56px; line-height: 1.04; font-weight: 300; letter-spacing: -0.035em;">{{t.bonjour}}</h1>
+    <p style="margin: 0; font-size: 18px; color: #6B6964;">{{t.intro}}</p>
+  </section>
+
+  <section aria-label="{{t.resume}}" style="max-width: 1160px; margin: 0 auto; padding: 28px 24px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px;">
+    <div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: 13px; color: #6B6964;">{{t.dejaPaye}}</span><strong class="mono" style="font-size: 26px; font-weight: 500;"><bdi dir="ltr">3 800 000</bdi> {{t.da}}</strong><div style="height: 6px; background: #EEEDEA; border-radius: 3px; margin-top: 6px;"><div style="width: 40%; height: 6px; background: #C9A24A; border-radius: 3px;"></div></div></div>
+    <div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: 13px; color: #6B6964;">{{t.reste}}</span><strong class="mono" style="font-size: 26px; font-weight: 500;"><bdi dir="ltr">5 700 000</bdi> {{t.da}}</strong><span style="font-size: 13px; color: #6B6964;">{{t.restantes}}</span></div>
+    <div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 6px; border-color: #E8D9B4; background: #FFFBF1;"><span style="font-size: 13px; color: #6B6964;">{{t.prochaine}}</span><strong class="mono" style="font-size: 26px; font-weight: 500;"><bdi dir="ltr">316 667</bdi> {{t.da}}</strong><span style="font-size: 13px; color: #7A4A00; font-weight: 600;">{{t.dans}}</span></div>
+    <div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 6px;"><span style="font-size: 13px; color: #6B6964;">{{t.chantier}}</span><strong class="mono" style="font-size: 26px; font-weight: 500;">[XX] %</strong><span style="font-size: 13px; color: #6B6964;">{{t.livraison}}</span></div>
+  </section>
+
+  <div style="max-width: 1160px; margin: 0 auto; padding: 28px 24px 96px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
+    <main style="flex: 999 1 620px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
+      <div role="tablist" aria-label="{{t.rubriques}}" style="display: flex; flex-wrap: wrap; gap: 8px;">
+        <sc-for list="{{ tabs }}" as="tb" hint-placeholder-count="4">
+          <button type="button" role="tab" class="tab" aria-selected="{{tb.on}}" onClick="{{ tb.pick }}" style="background: {{tb.bg}}; color: {{tb.fg}}; border: 1px solid {{tb.bd}};">{{tb.label}}</button>
+        </sc-for>
+      </div>
+
+      <sc-if value="{{ show.ech }}" hint-placeholder-val="{{ true }}">
+        <div class="card" style="overflow: hidden;">
+          <div class="row" style="border-top: 0; background: #FAF9F6; color: #6B6964; font-size: 13px;"><span>{{t.echTitre}}</span><a href="#ech" style="font-weight: 600;">{{t.telecharger}}</a></div>
+          <sc-for list="{{ echeances }}" as="e" hint-placeholder-count="6">
+            <div class="row">
+              <span style="min-width: 160px;">{{e.libelle}}</span>
+              <span class="mono" dir="ltr" style="color: #6B6964; min-width: 110px;">{{e.date}}</span>
+              <span class="mono" style="min-width: 130px; text-align: end;"><bdi dir="ltr">{{e.montant}}</bdi> {{t.da}}</span>
+              <span style="font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: {{e.bg}}; color: {{e.fg}}; min-width: 72px; text-align: center;">{{e.statut}}</span>
+              <span style="min-width: 90px; text-align: end;"><sc-if value="{{ e.recu }}" hint-placeholder-val="{{ true }}"><a href="#ech" style="font-weight: 600;">{{t.recu}}</a></sc-if></span>
+            </div>
+          </sc-for>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ show.docs }}" hint-placeholder-val="{{ false }}">
+        <div class="card" style="overflow: hidden;">
+          <sc-for list="{{ docs }}" as="d" hint-placeholder-count="5">
+            <div class="row" style="border-top: {{d.bt}};"><span style="display: flex; align-items: center; gap: 12px;"><span class="mono" style="font-size: 11px; padding: 4px 6px; border-radius: 6px; background: #F2EEE4; color: #7A5C14;">PDF</span>{{d.nom}}</span><span style="color: #6B6964;">{{d.info}}</span><a href="#docs" style="font-weight: 600;">{{t.ouvrir}}</a></div>
+          </sc-for>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ show.chantier }}" hint-placeholder-val="{{ false }}">
+        <div class="card" style="padding: 20px; display: flex; flex-direction: column; gap: 16px;">
+          <div style="display: flex; justify-content: space-between; font-size: 14px;"><span style="color: #6B6964;">{{t.avancementBloc}}</span><strong class="mono">[XX] %</strong></div>
+          <div style="height: 8px; background: #EEEDEA; border-radius: 4px;"><div style="width: 58%; height: 8px; background: #C9A24A; border-radius: 4px;"></div></div>
+          <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr)); gap: 12px;">
+            <sc-for list="{{ photos }}" as="p" hint-placeholder-count="3">
+              <li style="display: flex; flex-direction: column; gap: 6px;"><div class="ph" style="height: 120px; border-radius: 14px;">{{p.ph}}</div><span style="font-size: 13px;"><strong>{{t.mois}}</strong> · {{p.txt}}</span></li>
+            </sc-for>
+          </ol>
+        </div>
+      </sc-if>
+
+      <sc-if value="{{ show.fin }}" hint-placeholder-val="{{ false }}">
+        <div class="card" style="padding: 24px; display: flex; flex-direction: column; gap: 14px;">
+          <p style="margin: 0; font-size: 15px; color: #3E3C38;">{{t.finP}}</p>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 12px;">
+            <sc-for list="{{ finitions }}" as="f" hint-placeholder-count="3">
+              <div style="border: 1px solid #ECEAE5; border-radius: 18px; overflow: hidden;"><div class="ph" style="height: 110px;">{{f.ph}}</div><div style="padding: 12px; font-size: 14px; display: flex; flex-direction: column; gap: 2px;"><strong>{{f.nom}}</strong><span style="color: #6B6964;">{{f.info}}</span></div></div>
+            </sc-for>
+          </div>
+          <button type="button" class="btn btn-main" style="align-self: flex-start;">{{t.enregistrer}}</button>
+        </div>
+      </sc-if>
+    </main>
+
+    <aside style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
+      <div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 12px;">
+        <span style="font-size: 13px; color: #6B6964;">{{t.conseillere}}</span>
+        <div style="display: flex; align-items: center; gap: 12px;"><span class="ph" style="width: 48px; height: 48px; border-radius: 24px; padding: 0; font-size: 11px;">{{t.photo}}</span><div><strong style="font-size: 16px;">{{t.nomCommercial}}</strong><br><span style="font-size: 13px; color: #6B6964;">{{t.repond}}</span></div></div>
+        <a class="btn btn-gold" href="#wa">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.6l1.3-1.2 2 1-1 2c-3.6 0-7.8-4.2-7.8-7.8l2-1 1 2z"/></svg>
+          {{t.ecrireWa}}
+        </a>
+        <a class="btn btn-line" href="#rdv">{{t.rdvLong}}</a>
+      </div>
+      <div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 10px;">
+        <strong style="font-size: 15px; font-weight: 600;">{{t.payerH}}</strong>
+        <p style="margin: 0; font-size: 14px; color: #6B6964; line-height: 1.5;">{{t.payerP}}</p>
+        <a href="#rib" style="font-size: 14px; font-weight: 600; padding: 8px 0;">{{t.coordonnees}}</a>
+      </div>
+      <div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 10px;">
+        <strong style="font-size: 15px; font-weight: 600;">{{t.parrainH}}</strong>
+        <p style="margin: 0; font-size: 14px; color: #6B6964; line-height: 1.5;">{{t.parrainP}}</p>
+        <button type="button" class="btn btn-line">{{t.partager}}</button>
+      </div>
+    </aside>
+  </div>
+</div>
+</script>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2000}}'>
+const AR_FONT = "'IBM Plex Sans Arabic', Inter, system-ui, sans-serif";
+function lireLangue() { try { const v = window.localStorage.getItem('dp-lang'); return v === 'ar' || v === 'en' ? v : 'fr'; } catch (e) { return 'fr'; } }
+function garderLangue(l) { try { window.localStorage.setItem('dp-lang', l); } catch (e) {} }
+const T = {
+  fr: {
+    langAria: "Langue", espace: "Espace client", deconnexion: "Se déconnecter", monLogement: "Mon logement", bonjour: "Bonjour [Prénom]",
+    intro: "Votre F3, lot A-203, [Nom de la résidence]. Toutes les informations de votre achat, au même endroit.",
+    resume: "Résumé", dejaPaye: "Déjà payé (exemple)", reste: "Reste à payer", restantes: "18 échéances restantes", prochaine: "Prochaine échéance", dans: "le [date] · dans 12 jours",
+    chantier: "Chantier", livraison: "Livraison prévue [T? 20??]", da: "DA",
+    rubriques: "Rubriques", tabs: ["Échéancier", "Documents", "Chantier", "Finitions"],
+    echTitre: "Échéancier · exemple sur 9 500 000 DA, apport 20 %, 24 mois", telecharger: "Télécharger (PDF)", recu: "Reçu",
+    lib: ["Réservation · 20 %", "Mensualité 1 / 24", "Mensualités 2 à 6", "Mensualité 7 / 24", "Mensualité 8 / 24", "Mensualités 9 à 24"],
+    st: { paye: "Payé", bientot: "Bientôt", avenir: "À venir" }, date: "[jj/mm/aaaa]",
+    docs: [["Contrat de réservation", "signé le [date]"], ["Contrat de vente sur plan (notarié)", "[date]"], ["Attestation de garantie FGCMPI", "[date]"], ["Plan coté du lot A-203", "version architecte"], ["Notice descriptive des finitions", "[date]"]],
+    ouvrir: "Ouvrir", avancementBloc: "Avancement de votre bloc (A)", mois: "[Mois]",
+    photos: [["Photo du mois", "gros œuvre 3e étage"], ["Photo", "dalle 2e étage"], ["Photo", "fondations"]],
+    finP: "Choisissez vos finitions avant le [date limite]. Les options payantes s'ajoutent à votre échéancier.",
+    finitions: [["Carrelage", "Sol séjour", "3 choix · inclus"], ["Cuisine", "Cuisine équipée", "option · [prix] DA"], ["Peinture", "Teintes murales", "6 choix · inclus"]],
+    enregistrer: "Enregistrer mes choix",
+    conseillere: "Votre conseillère", photo: "Photo", nomCommercial: "[Nom du commercial]", repond: "répond en moins de 2 h", ecrireWa: "Écrire sur WhatsApp", rdvLong: "Prendre rendez-vous",
+    payerH: "Payer une échéance", payerP: "Virement ou versement à l'agence. Votre reçu apparaît ici sous 24 h après réception.", coordonnees: "Voir les coordonnées de paiement →",
+    parrainH: "Parrainez un proche", parrainP: "S'il achète chez Derriche Promotion, vous recevez [avantage à définir].", partager: "Partager mon lien"
+  },
+  en: {
+    langAria: "Language", espace: "Client area", deconnexion: "Sign out", monLogement: "My home", bonjour: "Hello [First name]",
+    intro: "Your F3, unit A-203, [Residence name]. Everything about your purchase, in one place.",
+    resume: "Summary", dejaPaye: "Paid so far (example)", reste: "Left to pay", restantes: "18 payments remaining", prochaine: "Next payment", dans: "on [date] · in 12 days",
+    chantier: "Construction", livraison: "Expected delivery [Q? 20??]", da: "DZD",
+    rubriques: "Sections", tabs: ["Payment plan", "Documents", "Construction", "Finishes"],
+    echTitre: "Payment plan · example on 9,500,000 DZD, 20% down, 24 months", telecharger: "Download (PDF)", recu: "Receipt",
+    lib: ["Booking · 20%", "Payment 1 / 24", "Payments 2 to 6", "Payment 7 / 24", "Payment 8 / 24", "Payments 9 to 24"],
+    st: { paye: "Paid", bientot: "Due soon", avenir: "Upcoming" }, date: "[dd/mm/yyyy]",
+    docs: [["Booking contract", "signed on [date]"], ["Off-plan sale contract (notarised)", "[date]"], ["FGCMPI guarantee certificate", "[date]"], ["Dimensioned plan of unit A-203", "architect's version"], ["Specification of finishes", "[date]"]],
+    ouvrir: "Open", avancementBloc: "Progress of your block (A)", mois: "[Month]",
+    photos: [["Photo of the month", "structure, 3rd floor"], ["Photo", "2nd floor slab"], ["Photo", "foundations"]],
+    finP: "Choose your finishes before [deadline]. Paid options are added to your payment plan.",
+    finitions: [["Tiles", "Living room floor", "3 choices · included"], ["Kitchen", "Fitted kitchen", "option · [price] DZD"], ["Paint", "Wall colours", "6 choices · included"]],
+    enregistrer: "Save my choices",
+    conseillere: "Your advisor", photo: "Photo", nomCommercial: "[Advisor name]", repond: "replies within 2 h", ecrireWa: "Message on WhatsApp", rdvLong: "Book an appointment",
+    payerH: "Pay an instalment", payerP: "Bank transfer or payment at the office. Your receipt appears here within 24 h of receipt.", coordonnees: "See payment details →",
+    parrainH: "Refer someone", parrainP: "If they buy from Derriche Promotion, you receive [reward to be defined].", partager: "Share my link"
+  },
+  ar: {
+    langAria: "اللغة", espace: "فضاء الزبون", deconnexion: "تسجيل الخروج", monLogement: "مسكني", bonjour: "مرحبًا [الاسم]",
+    intro: "شقتكم F3، رقم A-203، [اسم الإقامة]. كل معلومات شرائكم في مكان واحد.",
+    resume: "ملخّص", dejaPaye: "المدفوع حتى الآن (مثال)", reste: "المتبقّي للدفع", restantes: "18 قسطًا متبقيًا", prochaine: "القسط القادم", dans: "يوم [التاريخ] · بعد 12 يومًا",
+    chantier: "الأشغال", livraison: "التسليم المتوقّع [الفصل ? 20??]", da: "دج",
+    rubriques: "الأقسام", tabs: ["جدول الدفع", "الوثائق", "الأشغال", "التشطيبات"],
+    echTitre: "جدول الدفع · مثال على 9 500 000 دج، دفعة أولى 20 %، 24 شهرًا", telecharger: "تحميل (PDF)", recu: "الوصل",
+    lib: ["الحجز · 20 %", "القسط 1 / 24", "الأقساط 2 إلى 6", "القسط 7 / 24", "القسط 8 / 24", "الأقساط 9 إلى 24"],
+    st: { paye: "مدفوع", bientot: "قريبًا", avenir: "لاحقًا" }, date: "[يي/شش/سسسس]",
+    docs: [["عقد الحجز", "موقّع يوم [التاريخ]"], ["عقد البيع على المخطط (موثّق)", "[التاريخ]"], ["شهادة ضمان FGCMPI", "[التاريخ]"], ["المخطط المفصّل للشقة A-203", "نسخة المهندس"], ["دفتر وصف التشطيبات", "[التاريخ]"]],
+    ouvrir: "فتح", avancementBloc: "تقدّم عمارتكم (A)", mois: "[الشهر]",
+    photos: [["صورة الشهر", "الهيكل، الطابق 3"], ["صورة", "بلاطة الطابق 2"], ["صورة", "الأساسات"]],
+    finP: "اختاروا تشطيباتكم قبل [آخر أجل]. الخيارات المدفوعة تُضاف إلى جدول الدفع.",
+    finitions: [["البلاط", "أرضية الصالون", "3 خيارات · مشمولة"], ["المطبخ", "مطبخ مجهّز", "اختياري · [السعر] دج"], ["الطلاء", "ألوان الجدران", "6 خيارات · مشمولة"]],
+    enregistrer: "حفظ اختياراتي",
+    conseillere: "مستشارتكم", photo: "صورة", nomCommercial: "[اسم المستشار]", repond: "ترد في أقل من ساعتين", ecrireWa: "راسلوا عبر واتساب", rdvLong: "احجز موعدًا",
+    payerH: "دفع قسط", payerP: "تحويل بنكي أو دفع في الوكالة. يظهر وصلكم هنا خلال 24 ساعة من الاستلام.", coordonnees: "عرض معلومات الدفع ←",
+    parrainH: "رشّحوا أحد معارفكم", parrainP: "إذا اشترى من Derriche Promotion، تحصلون على [ميزة تُحدَّد لاحقًا].", partager: "مشاركة رابطي"
+  }
+};
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'ech', lang: lireLangue() };
+  }
+  renderVals() {
+    const lang = this.state.lang;
+    const t = T[lang];
+    const langs = [['fr', 'FR'], ['ar', 'عربي'], ['en', 'EN']].map(([code, label]) => {
+      const on = code === lang;
+      return { code, label, on: on ? 'true' : 'false', fg: on ? '#111111' : '#6B6964', fw: on ? '700' : '500', font: code === 'ar' ? AR_FONT : 'Inter, sans-serif', ring: on ? 'inset 0 0 0 1.5px #111111' : 'none', pick: () => { garderLangue(code); this.setState({ lang: code }); } };
+    });
+    const tab = this.state.tab;
+    const ids = ['ech', 'docs', 'chantier', 'fin'];
+    const tabs = ids.map((id, i) => {
+      const on = id === tab;
+      return { label: t.tabs[i], on: on ? 'true' : 'false', bg: on ? '#111111' : '#FFFFFF', fg: on ? '#FFFFFF' : '#3E3C38', bd: on ? '#111111' : '#E4E2DC', pick: () => this.setState({ tab: id }) };
+    });
+    const S = {
+      paye: { statut: t.st.paye, bg: '#E3F1E4', fg: '#1E5B22', recu: true },
+      bientot: { statut: t.st.bientot, bg: '#FDF0DC', fg: '#7A4A00', recu: false },
+      avenir: { statut: t.st.avenir, bg: '#F0EEEA', fg: '#3E3C38', recu: false }
+    };
+    const plan = [['1 900 000', 'paye', 1], ['316 667', 'paye', 1], ['1 583 333', 'paye', 0], ['316 667', 'bientot', 1], ['316 667', 'avenir', 1], ['5 066 666', 'avenir', 0]];
+    const echeances = plan.map((p, i) => Object.assign({ libelle: t.lib[i], date: p[2] ? t.date : '[…]', montant: p[0] }, S[p[1]]));
+    return {
+      t, langs, lang, tabs, echeances,
+      dir: lang === 'ar' ? 'rtl' : 'ltr',
+      font: lang === 'ar' ? AR_FONT : "Inter, 'IBM Plex Sans Arabic', system-ui, sans-serif",
+      docs: t.docs.map((d, i) => ({ nom: d[0], info: d[1], bt: i === 0 ? '0' : '1px solid #F0EEEA' })),
+      photos: t.photos.map((p) => ({ ph: p[0], txt: p[1] })),
+      finitions: t.finitions.map((f) => ({ ph: f[0], nom: f[1], info: f[2] })),
+      show: { ech: tab === 'ech', docs: tab === 'docs', chantier: tab === 'chantier', fin: tab === 'fin' }
+    };
+  }
+}
+</script>
+</body>
+</html>

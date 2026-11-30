@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile · Fiche appartement · Derriche Promotion</title>
+<link rel="icon" href="logo.jpg">
+<script src="dp-runtime.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script type="text/x-dp-template">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#8A6A1F}a:hover{color:#5A430E}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 20px;border-radius:14px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-sizing:border-box}
+.btn-main{background:#111111;color:#FFFFFF}.btn-main:hover{color:#FFFFFF}
+.btn-line{background:#FFFFFF;color:#111111;border:1px solid #E4E2DC}.btn-line:hover{color:#111111}
+.btn-gold{background:#C9A24A;color:#111111}.btn-gold:hover{color:#111111}
+.ph{display:flex;align-items:center;justify-content:center;background:#EEEDEA;color:#5E5C57;font-size:13px;text-align:center;padding:12px;box-sizing:border-box;white-space:pre-line}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:13px;color:#6B6964;margin:0}
+.eyebrow::before{content:"";width:24px;height:1px;background:#C9C6BE}
+.mono{font-family:'JetBrains Mono', ui-monospace, monospace}
+.tab{min-height:40px;padding:0 14px;border-radius:999px;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.chip{flex:1;min-height:44px;border-radius:12px;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.room{border:1.5px solid #2A2826;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;text-align:center;background:#FFFFFF}
+.ibtn{min-width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,0.9);border:1px solid #ECEAE5;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#111111;box-sizing:border-box}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0 !important;font-weight:400 !important;line-height:1.3 !important}
+[dir=rtl] .mono{font-family:'IBM Plex Sans Arabic', ui-monospace, monospace}
+[dir=rtl] .flip{transform:scaleX(-1)}
+</style>
+</helmet>
+<div dir="{{dir}}" lang="{{lang}}" style="width: 390px; min-height: 1580px; position: relative; font-family: {{font}}; color: #111111; background: #FFFFFF; overflow: hidden;">
+
+  <header style="position: absolute; top: 12px; left: 12px; right: 12px; z-index: 5; display: flex; align-items: center; justify-content: space-between;">
+    <a class="ibtn" href="MobileProjet.dc.html" aria-label="{{t.retour}}">
+      <svg class="flip" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+    </a>
+    <div style="display: flex; gap: 8px;">
+      <button type="button" class="ibtn" onClick="{{ nextLang }}" aria-label="{{t.langAria}}" style="font-size: 13px; font-weight: 700; font-family: {{nextFont}}; padding: 0 8px;">{{nextLabel}}</button>
+      <button type="button" class="ibtn" aria-label="{{t.favoris}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A6A1F" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></button>
+      <button type="button" class="ibtn" aria-label="{{t.partager}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg></button>
+    </div>
+  </header>
+
+  <div style="height: 380px;">
+    <sc-if value="{{ show.photos }}" hint-placeholder-val="{{ true }}"><div class="ph" style="height: 380px;">{{t.phPhotos}}</div></sc-if>
+    <sc-if value="{{ show.plan }}" hint-placeholder-val="{{ false }}">
+      <div dir="ltr" style="height: 380px; background: #FAF8F3; padding: 72px 20px 20px; box-sizing: border-box;">
+        <div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-template-rows: 90px 70px 80px 34px; height: 100%;">
+          <div class="room" style="grid-row: span 2;"><strong>{{t.p.sejour}}</strong>[XX] m²</div>
+          <div class="room"><strong>{{t.p.ch1}}</strong>[XX] m²</div>
+          <div class="room"><strong>{{t.p.ch2}}</strong>[XX] m²</div>
+          <div class="room"><strong>{{t.p.hall}}</strong></div>
+          <div class="room"><strong>{{t.p.sdb}}</strong></div>
+          <div class="room"><strong>{{t.p.cuisine}}</strong>[XX] m²</div>
+          <div class="room"><strong>{{t.p.wc}}</strong></div>
+          <div class="room" style="border-style: dashed;"><strong>{{t.p.sechoir}}</strong></div>
+          <div class="room" style="grid-column: span 3; border-style: dashed; background: #F1EADB;"><strong>{{t.p.balcon}}</strong></div>
+        </div>
+      </div>
+    </sc-if>
+    <sc-if value="{{ show.v360 }}" hint-placeholder-val="{{ false }}">
+      <div style="height: 380px; background: #1A1815; color: #E6DFD0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 20px; box-sizing: border-box; text-align: center;">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#D9B865" stroke-width="1.5" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="4"/><path d="M12 3v18M3 12h2M19 12h2"/></svg>
+        <strong style="font-size: 17px; font-weight: 500;">{{t.v360}}</strong>
+        <button type="button" class="btn btn-gold" style="min-height: 44px;">{{t.vr}}</button>
+      </div>
+    </sc-if>
+    <sc-if value="{{ show.v3d }}" hint-placeholder-val="{{ false }}"><div class="ph" style="height: 380px;">{{t.ph3d}}</div></sc-if>
+    <sc-if value="{{ show.vue }}" hint-placeholder-val="{{ false }}"><div class="ph" style="height: 380px;">{{t.phVue}}</div></sc-if>
+  </div>
+
+  <div role="tablist" aria-label="{{t.modes}}" style="overflow-x: auto; padding: 12px 0;">
+    <div style="display: flex; gap: 6px; padding: 0 20px; width: max-content;">
+      <sc-for list="{{ tabs }}" as="tb" hint-placeholder-count="5">
+        <button type="button" role="tab" class="tab" aria-selected="{{tb.on}}" onClick="{{ tb.pick }}" style="background: {{tb.bg}}; color: {{tb.fg}}; border: 1px solid {{tb.bd}};">{{tb.label}}</button>
+      </sc-for>
+    </div>
+  </div>
+
+  <section aria-labelledby="mb-titre" style="padding: 12px 20px 0; display: flex; flex-direction: column; gap: 10px;">
+    <span style="align-self: flex-start; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: #E3F1E4; color: #1E5B22;">{{t.disponible}}</span>
+    <h1 id="mb-titre" style="margin: 0; font-size: 34px; line-height: 1.06; font-weight: 300; letter-spacing: -0.03em;">{{t.h1}}</h1>
+    <p style="margin: 0; font-size: 14px; color: #6B6964;">{{t.sous}}</p>
+    <dl style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 8px 0 0;">
+      <div style="padding: 12px; border-radius: 14px; background: #F7F6F3;"><dt style="font-size: 11px; color: #6B6964;">{{t.surface}}</dt><dd class="mono" style="margin: 4px 0 0; font-size: 15px;">[XX] m²</dd></div>
+      <div style="padding: 12px; border-radius: 14px; background: #F7F6F3;"><dt style="font-size: 11px; color: #6B6964;">{{t.orientation}}</dt><dd style="margin: 4px 0 0; font-size: 15px;">{{t.sud}}</dd></div>
+      <div style="padding: 12px; border-radius: 14px; background: #F7F6F3;"><dt style="font-size: 11px; color: #6B6964;">{{t.chantier}}</dt><dd class="mono" style="margin: 4px 0 0; font-size: 15px;">[XX] %</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="mb-simu" style="margin: 32px 20px 0; padding: 20px; border-radius: 22px; background: #F7F6F3; display: flex; flex-direction: column; gap: 14px;">
+    <p class="eyebrow">{{t.simuEy}}</p>
+    <h2 id="mb-simu" style="margin: 0; font-size: 26px; font-weight: 300; letter-spacing: -0.02em;">{{t.simuH}}</h2>
+    <div style="display: flex; flex-direction: column; gap: 8px;">
+      <span style="font-size: 13px; font-weight: 600;">{{t.apport}}</span>
+      <div role="group" aria-label="{{t.apport}}" style="display: flex; gap: 6px;">
+        <sc-for list="{{ apports }}" as="a" hint-placeholder-count="3">
+          <button type="button" class="chip" aria-pressed="{{a.on}}" onClick="{{ a.pick }}" style="background: {{a.bg}}; color: {{a.fg}}; border: 1px solid {{a.bd}};">{{a.label}}</button>
+        </sc-for>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px;">
+      <span style="font-size: 13px; font-weight: 600;">{{t.duree}}</span>
+      <div role="group" aria-label="{{t.duree}}" style="display: flex; gap: 6px;">
+        <sc-for list="{{ durees }}" as="d" hint-placeholder-count="3">
+          <button type="button" class="chip" aria-pressed="{{d.on}}" onClick="{{ d.pick }}" style="background: {{d.bg}}; color: {{d.fg}}; border: 1px solid {{d.bd}};">{{d.label}}</button>
+        </sc-for>
+      </div>
+    </div>
+    <div style="border-top: 1px solid #E4E2DC; padding-top: 14px;">
+      <span style="font-size: 14px; color: #6B6964;">{{t.apport}} <strong class="mono" style="color: #111111; font-weight: 500;"><bdi dir="ltr">{{apportDA}}</bdi> {{t.da}}</strong></span>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 2px;"><span style="font-size: 13px; color: #6B6964;">{{t.parMois}}</span><strong class="mono" style="font-size: 30px; font-weight: 500; color: #8A6A1F;"><bdi dir="ltr">{{mensuel}}</bdi> {{t.da}}</strong></div>
+  </section>
+
+  <section aria-labelledby="mb-carac" style="padding: 32px 20px 160px; display: flex; flex-direction: column; gap: 8px;">
+    <h2 id="mb-carac" style="margin: 0 0 6px; font-size: 26px; font-weight: 300; letter-spacing: -0.02em;">{{t.caracH}}</h2>
+    <dl style="margin: 0; font-size: 15px;">
+      <sc-for list="{{ carac }}" as="c" hint-placeholder-count="4">
+        <div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: {{c.bb}};"><dt style="color: #6B6964;">{{c.a}}</dt><dd style="margin: 0;">{{c.b}}</dd></div>
+      </sc-for>
+    </dl>
+    <a class="btn btn-line" href="#wa" style="margin-top: 12px;">{{t.question}}</a>
+  </section>
+
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; z-index: 6; padding: 12px 14px 20px; background: rgba(255,255,255,0.94); backdrop-filter: blur(12px); border-top: 1px solid #ECEAE5; display: flex; align-items: center; gap: 12px;">
+    <div style="flex: 1; display: flex; flex-direction: column;"><strong class="mono" style="font-size: 17px; font-weight: 500;">{{t.prix}}</strong><span style="font-size: 12px; color: #6B6964;">{{t.euro}}</span></div>
+    <a class="btn btn-gold" href="#option" style="flex: 0 0 auto; padding: 0 18px;">{{t.option}}</a>
+  </div>
+</div>
+</script>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1580}}'>
+const AR_FONT = "'IBM Plex Sans Arabic', Inter, system-ui, sans-serif";
+function lireLangue() { try { const v = window.localStorage.getItem('dp-lang'); return v === 'ar' || v === 'en' ? v : 'fr'; } catch (e) { return 'fr'; } }
+function garderLangue(l) { try { window.localStorage.setItem('dp-lang', l); } catch (e) {} }
+const T = {
+  fr: {
+    langAria: "Changer de langue", retour: "Retour au projet", favoris: "Ajouter aux favoris", partager: "Partager",
+    phPhotos: "Rendu 3D · séjour\n(glisser pour la photo suivante)",
+    p: { sejour: "Séjour", ch1: "Ch. 1", ch2: "Ch. 2", hall: "Hall", sdb: "SDB", cuisine: "Cuisine", wc: "WC", sechoir: "Séchoir", balcon: "Balcon · [X] m²" },
+    v360: "Visite 360° · bougez votre téléphone", vr: "Mode VR (carton)", ph3d: "Vue 3D sans plafond\ntournez avec le doigt", phVue: "Vue réelle depuis le balcon (drone, 2e étage)",
+    modes: "Modes d'affichage", tabs: ["Photos", "Plan 2D", "360°", "3D", "Vue balcon"],
+    disponible: "Disponible", h1: "F3 · Bloc A · 2e étage", sous: "[Nom de la résidence] · lot A-203 · livraison [T? 20??]",
+    surface: "Surface", orientation: "Orientation", sud: "[Sud]", chantier: "Chantier",
+    simuEy: "Simulation · prix exemple 9 500 000 DA", simuH: "Combien par mois ?", apport: "Apport", duree: "Durée", mois: "mois", parMois: "Par mois", da: "DA",
+    caracH: "Caractéristiques", carac: [["Type", "F3 · 3 pièces"], ["Étage", "2e sur 5, ascenseur"], ["Parking", "[En option]"], ["Garantie", "FGCMPI"]],
+    question: "Poser une question sur WhatsApp", prix: "[prix] DA", euro: "≈ [€] € · indicatif", option: "Poser une option"
+  },
+  en: {
+    langAria: "Change language", retour: "Back to the project", favoris: "Add to favourites", partager: "Share",
+    phPhotos: "3D render · living room\n(swipe for the next photo)",
+    p: { sejour: "Living", ch1: "Bed 1", ch2: "Bed 2", hall: "Hall", sdb: "Bath", cuisine: "Kitchen", wc: "WC", sechoir: "Drying", balcon: "Balcony · [X] m²" },
+    v360: "360° tour · move your phone", vr: "VR mode (cardboard)", ph3d: "3D view without ceiling\nrotate with your finger", phVue: "Real view from the balcony (drone, 2nd floor)",
+    modes: "View modes", tabs: ["Photos", "2D plan", "360°", "3D", "Balcony view"],
+    disponible: "Available", h1: "F3 · Block A · 2nd floor", sous: "[Residence name] · unit A-203 · delivery [Q? 20??]",
+    surface: "Area", orientation: "Facing", sud: "[South]", chantier: "Construction",
+    simuEy: "Simulation · example price 9,500,000 DZD", simuH: "How much per month?", apport: "Down payment", duree: "Duration", mois: "months", parMois: "Per month", da: "DZD",
+    caracH: "Features", carac: [["Type", "F3 · 3 rooms"], ["Floor", "2nd of 5, lift"], ["Parking", "[Optional]"], ["Guarantee", "FGCMPI"]],
+    question: "Ask a question on WhatsApp", prix: "[price] DZD", euro: "≈ €[€] · indicative", option: "Place a hold"
+  },
+  ar: {
+    langAria: "تغيير اللغة", retour: "الرجوع إلى المشروع", favoris: "إضافة إلى المفضّلة", partager: "مشاركة",
+    phPhotos: "تصوّر ثلاثي الأبعاد · الصالون\n(اسحبوا للصورة التالية)",
+    p: { sejour: "الصالون", ch1: "غرفة 1", ch2: "غرفة 2", hall: "البهو", sdb: "الحمّام", cuisine: "المطبخ", wc: "المرحاض", sechoir: "المجفّف", balcon: "الشرفة · [X] م²" },
+    v360: "جولة 360° · حرّكوا هاتفكم", vr: "وضع الواقع الافتراضي (كرتون)", ph3d: "عرض ثلاثي الأبعاد دون سقف\nأديروه بالإصبع", phVue: "المنظر الحقيقي من الشرفة (طائرة مسيّرة، الطابق 2)",
+    modes: "طرق العرض", tabs: ["صور", "مخطط", "360°", "ثلاثي الأبعاد", "منظر الشرفة"],
+    disponible: "متاح", h1: "F3 · العمارة A · الطابق 2", sous: "[اسم الإقامة] · الشقة A-203 · التسليم [الفصل ? 20??]",
+    surface: "المساحة", orientation: "الاتجاه", sud: "[الجنوب]", chantier: "الأشغال",
+    simuEy: "حساب تقريبي · سعر مثال 9 500 000 دج", simuH: "كم شهريًا؟", apport: "الدفعة الأولى", duree: "المدة", mois: "شهرًا", parMois: "شهريًا", da: "دج",
+    caracH: "المواصفات", carac: [["النوع", "F3 · 3 غرف"], ["الطابق", "2 من 5، مصعد"], ["الموقف", "[اختياري]"], ["الضمان", "FGCMPI"]],
+    question: "اطرحوا سؤالًا عبر واتساب", prix: "[السعر] دج", euro: "≈ [€] يورو · تقريبي", option: "حجز مؤقت"
+  }
+};
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'photos', apport: 20, duree: 24, lang: lireLangue() };
+  }
+  fmt(n) {
+    return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  }
+  renderVals() {
+    const lang = this.state.lang;
+    const t = T[lang];
+    const defs = [['fr', 'FR'], ['ar', 'عربي'], ['en', 'EN']];
+    const idx = defs.findIndex((d) => d[0] === lang);
+    const next = defs[(idx + 1) % 3];
+    const tab = this.state.tab;
+    const pill = (on) => ({ bg: on ? '#111111' : '#FFFFFF', fg: on ? '#FFFFFF' : '#3E3C38', bd: on ? '#111111' : '#E4E2DC', on: on ? 'true' : 'false' });
+    const ids = ['photos', 'plan', 'v360', 'v3d', 'vue'];
+    const tabs = ids.map((id, i) => ({ label: t.tabs[i], ...pill(id === tab), pick: () => this.setState({ tab: id }) }));
+    const apports = [10, 20, 30].map((p) => ({ label: p + ' %', ...pill(p === this.state.apport), pick: () => this.setState({ apport: p }) }));
+    const durees = [12, 24, 36].map((m) => ({ label: m + ' ' + t.mois, ...pill(m === this.state.duree), pick: () => this.setState({ duree: m }) }));
+    const prix = 9500000;
+    const apportDA = prix * this.state.apport / 100;
+    return {
+      t, lang, tabs, apports, durees,
+      dir: lang === 'ar' ? 'rtl' : 'ltr',
+      font: lang === 'ar' ? AR_FONT : "Inter, 'IBM Plex Sans Arabic', system-ui, sans-serif",
+      nextLabel: next[1], nextFont: next[0] === 'ar' ? AR_FONT : 'Inter, sans-serif',
+      nextLang: () => { garderLangue(next[0]); this.setState({ lang: next[0] }); },
+      carac: t.carac.map((c, i) => ({ a: c[0], b: c[1], bb: i === 3 ? '0' : '1px solid #ECEAE5' })),
+      show: { photos: tab === 'photos', plan: tab === 'plan', v360: tab === 'v360', v3d: tab === 'v3d', vue: tab === 'vue' },
+      apportDA: this.fmt(apportDA), mensuel: this.fmt((prix - apportDA) / this.state.duree)
+    };
+  }
+}
+</script>
+</body>
+</html>

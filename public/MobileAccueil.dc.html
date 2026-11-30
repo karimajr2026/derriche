@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mobile · Accueil · Derriche Promotion</title>
+<link rel="icon" href="logo.jpg">
+<script src="dp-runtime.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script type="text/x-dp-template">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#8A6A1F}a:hover{color:#5A430E}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 20px;border-radius:14px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-sizing:border-box}
+.btn-main{background:#111111;color:#FFFFFF;box-shadow:0 8px 24px rgba(17,17,17,0.22)}.btn-main:hover{color:#FFFFFF}
+.btn-line{background:#FFFFFF;color:#111111;border:1px solid #E4E2DC}.btn-line:hover{color:#111111}
+.btn-gold{background:#C9A24A;color:#111111}.btn-gold:hover{color:#111111}
+.ph{display:flex;align-items:center;justify-content:center;background:#EEEDEA;color:#5E5C57;font-size:13px;text-align:center;padding:12px;box-sizing:border-box}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:13px;color:#6B6964;margin:0}
+.eyebrow::before{content:"";width:24px;height:1px;background:#C9C6BE}
+.mono{font-family:'JetBrains Mono', ui-monospace, monospace}
+.card{background:#FFFFFF;border:1px solid #ECEAE5;border-radius:22px}
+.mist{position:absolute;inset:0;background:radial-gradient(45% 30% at 60% 40%, rgba(201,162,74,0.60), rgba(201,162,74,0) 70%),radial-gradient(55% 35% at 10% 80%, rgba(201,162,74,0.30), rgba(201,162,74,0) 72%),radial-gradient(60% 40% at 90% 15%, rgba(40,36,30,0.12), rgba(40,36,30,0) 70%),radial-gradient(70% 40% at 25% 10%, rgba(255,255,255,0.95), rgba(255,255,255,0) 70%),#EFEDE8;background-size:160% 160%;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{0%{background-position:0% 0%}100%{background-position:100% 60%}}
+.mlink{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:0 4px;border-bottom:1px solid #ECEAE5;color:#111111;text-decoration:none;font-size:20px;font-weight:300}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0 !important;font-weight:400 !important;line-height:1.3 !important}
+[dir=rtl] .flip{display:inline-block;transform:scaleX(-1)}
+
+header.hd{background:transparent !important;border:0 !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;padding:0 !important;gap:10px !important}
+.chipz{background:rgba(255,255,255,0.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #ECEAE5;border-radius:16px;box-shadow:0 8px 24px rgba(17,17,17,0.08);box-sizing:border-box}
+</style>
+</helmet>
+<div dir="{{dir}}" lang="{{lang}}" style="width: 390px; min-height: 3220px; position: relative; font-family: {{font}}; color: #111111; background: #FFFFFF; overflow: hidden;">
+
+  <header dir="ltr" style="position: absolute; top: 12px; left: 12px; right: 12px; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 6px;">
+    <a class="chipz" href="MobileAccueil.dc.html" style="display: flex; align-items: center; gap: 8px; text-decoration: none; color: #111111; padding: 5px 12px 5px 5px; min-height: 48px;">
+      <img src="logo.jpg" alt="Logo Derriche Promotion" style="width: 36px; height: 36px; border-radius: 9px; object-fit: cover; display: block;">
+      <span style="font-size: 17px; font-weight: 500; font-family: Inter, sans-serif;">Derriche<span style="color: #8A6A1F;">Promotion</span></span>
+    </a>
+    <div style="display: flex; align-items: center; gap: 4px;">
+      <button type="button" onClick="{{ nextLang }}" class="chipz" aria-label="{{t.langAria}}" style="min-width: 48px; height: 48px; border-radius: 14px; background: #FFFFFF; cursor: pointer; font-size: 13px; font-weight: 700; font-family: {{nextFont}}; color: #111111; padding: 0 8px;">{{nextLabel}}</button>
+      <button type="button" onClick="{{ toggleMenu }}" aria-expanded="{{menuAria}}" class="chipz" aria-label="Menu" style="width: 48px; height: 48px; border-radius: 14px; display: flex; align-items: center; justify-content: center; cursor: pointer;">
+        <sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></sc-if>
+        <sc-if value="{{ menuFerme }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></sc-if>
+      </button>
+    </div>
+  </header>
+
+  <sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}">
+    <nav aria-label="Menu" style="position: absolute; top: 76px; left: 12px; right: 12px; z-index: 4; background: #FFFFFF; border: 1px solid #ECEAE5; border-radius: 18px; box-shadow: 0 20px 40px rgba(17,17,17,0.12); padding: 8px 18px 18px; display: flex; flex-direction: column;">
+      <a class="mlink" href="MobileProjet.dc.html">{{t.projets}} <span class="flip" aria-hidden="true">→</span></a>
+      <a class="mlink" href="#recherche">{{t.rechercher}} <span class="flip" aria-hidden="true">→</span></a>
+      <a class="mlink" href="#parcours">{{t.visite}} <span class="flip" aria-hidden="true">→</span></a>
+      <a class="mlink" href="#diaspora">{{t.diaspora}} <span class="flip" aria-hidden="true">→</span></a>
+      <a class="mlink" href="#contact">{{t.espace}} <span class="flip" aria-hidden="true">→</span></a>
+      <div role="group" aria-label="{{t.langAria}}" dir="ltr" style="display: flex; gap: 8px; margin: 14px 0;">
+        <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
+          <button type="button" lang="{{l.code}}" aria-pressed="{{l.on}}" onClick="{{ l.pick }}" style="flex: 1; min-height: 44px; border-radius: 12px; border: 1px solid {{l.bd}}; background: {{l.bg}}; color: {{l.fg}}; font-family: {{l.font}}; font-size: 15px; font-weight: 600; cursor: pointer;">{{l.label}}</button>
+        </sc-for>
+      </div>
+      <a class="btn btn-gold" href="#contact">{{t.rdvLong}}</a>
+    </nav>
+  </sc-if>
+
+  <section aria-labelledby="m-hero" style="position: relative; height: 640px; overflow: hidden;">
+    <div class="mist" aria-hidden="true"></div>
+    <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 140px; background: linear-gradient(rgba(255,255,255,0), #FFFFFF);"></div>
+    <div style="position: relative; padding: 130px 20px 0; display: flex; flex-direction: column; gap: 18px; align-items: flex-start;">
+      <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.8); border: 1px solid #E4E2DC; font-size: 12px; color: #3E3C38;"><span style="width: 8px; height: 8px; border-radius: 4px; background: #2E7D32;"></span>{{t.badge}}</span>
+      <h1 id="m-hero" style="margin: 0; font-size: 42px; line-height: 1.05; font-weight: 300; letter-spacing: -0.035em;">{{t.h1}}</h1>
+      <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3E3C38;">{{t.sub}}</p>
+      <div style="display: flex; flex-direction: column; gap: 10px; width: 100%;">
+        <a class="btn btn-main" href="MobileProjet.dc.html">{{t.cta1}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="btn btn-line" href="#parcours">{{t.cta2}}</a>
+      </div>
+      <p style="margin: 0; font-size: 12px; color: #6B6964;">{{t.small}}</p>
+    </div>
+  </section>
+
+  <div id="recherche" style="padding: 0 0 8px; overflow-x: auto;">
+    <ul aria-label="{{t.atoutsAria}}" style="list-style: none; margin: 0; padding: 0 20px; display: flex; gap: 8px; width: max-content;">
+      <li style="padding: 10px 14px; border: 1px solid #ECEAE5; border-radius: 999px; font-size: 13px; color: #3E3C38; white-space: nowrap;">{{t.a1}}</li>
+      <li style="padding: 10px 14px; border: 1px solid #ECEAE5; border-radius: 999px; font-size: 13px; color: #3E3C38; white-space: nowrap;">{{t.a2}}</li>
+      <li style="padding: 10px 14px; border: 1px solid #ECEAE5; border-radius: 999px; font-size: 13px; color: #3E3C38; white-space: nowrap;">{{t.a3}}</li>
+      <li style="padding: 10px 14px; border: 1px solid #ECEAE5; border-radius: 999px; font-size: 13px; color: #3E3C38; white-space: nowrap;">{{t.a4}}</li>
+    </ul>
+  </div>
+
+  <section id="parcours" aria-labelledby="m-parcours" style="background: #F7F6F3; padding: 56px 20px; margin-top: 32px; display: flex; flex-direction: column; gap: 14px;">
+    <p class="eyebrow">{{t.parcoursEy}}</p>
+    <h2 id="m-parcours" style="margin: 0; font-size: 34px; line-height: 1.08; font-weight: 300; letter-spacing: -0.03em; color: #2A2826;">{{t.parcoursH}}</h2>
+    <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 10px;">
+      <sc-for list="{{ etapes }}" as="e" hint-placeholder-count="4">
+        <article class="card" style="padding: 20px; display: flex; gap: 14px; align-items: flex-start;"><span class="mono" style="font-size: 13px; color: #8A6A1F; padding-top: 3px;">{{e.n}}</span><div><h3 style="margin: 0 0 4px; font-size: 20px; font-weight: 400;">{{e.h}}</h3><p style="margin: 0; font-size: 14px; line-height: 1.5; color: #6B6964;">{{e.p}}</p></div></article>
+      </sc-for>
+    </div>
+  </section>
+
+  <section aria-labelledby="m-visite" style="position: relative; overflow: hidden; background: #0A0A0A; color: #FFFFFF; padding: 56px 20px 0; display: flex; flex-direction: column; gap: 14px;">
+    <div aria-hidden="true" style="position: absolute; left: 50%; top: 60%; width: 600px; height: 500px; transform: translate(-50%, -30%); background: radial-gradient(closest-side, rgba(201,162,74,0.32), rgba(201,162,74,0));"></div>
+    <p class="eyebrow" style="position: relative; color: #A8A399;">{{t.visiteEy}}</p>
+    <h2 id="m-visite" style="position: relative; margin: 0; font-size: 34px; line-height: 1.08; font-weight: 300; letter-spacing: -0.03em;">{{t.visiteH}}</h2>
+    <div style="position: relative; margin: 24px auto 0; width: 220px; height: 380px; border-radius: 32px 32px 0 0; border: 6px solid #2A2620; border-bottom: 0; background: #16140F; padding: 10px 10px 0; box-sizing: border-box;">
+      <div class="ph" style="height: 100%; border-radius: 22px 22px 0 0; background: #24211B; color: #CFC6B4;">{{t.cap}}</div>
+    </div>
+  </section>
+
+  <section aria-labelledby="m-projets" style="padding: 56px 0 0; display: flex; flex-direction: column; gap: 14px;">
+    <div style="padding: 0 20px; display: flex; flex-direction: column; gap: 10px;">
+      <p class="eyebrow">{{t.projEy}}</p>
+      <h2 id="m-projets" style="margin: 0; font-size: 34px; line-height: 1.08; font-weight: 300; letter-spacing: -0.03em; color: #2A2826;">{{t.projH}}</h2>
+    </div>
+    <div style="overflow-x: auto; padding: 6px 0 6px;">
+      <div style="display: flex; gap: 12px; padding: 0 20px; width: max-content;">
+        <sc-for list="{{ residences }}" as="r" hint-placeholder-count="3">
+          <a href="MobileProjet.dc.html" class="card" style="width: 290px; overflow: hidden; text-decoration: none; color: #111111; display: flex; flex-direction: column;"><div class="ph" style="height: 170px;">{{r.rendu}}</div><div style="padding: 16px; display: flex; flex-direction: column; gap: 6px;"><strong style="font-size: 18px; font-weight: 500;">{{r.nom}}</strong><span style="font-size: 13px; color: #6B6964;">{{r.lieu}}</span><div style="height: 5px; background: #EEEDEA; border-radius: 3px;"><div style="width: {{r.pct}}; height: 5px; background: #C9A24A; border-radius: 3px;"></div></div></div></a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="diaspora" aria-labelledby="m-diaspora" style="margin: 48px 20px 0; padding: 24px; border-radius: 22px; background: #F7F6F3; display: flex; flex-direction: column; gap: 12px;">
+    <p class="eyebrow">{{t.diaEy}}</p>
+    <h2 id="m-diaspora" style="margin: 0; font-size: 28px; line-height: 1.1; font-weight: 300; letter-spacing: -0.02em;">{{t.diaH}}</h2>
+    <p style="margin: 0; font-size: 15px; line-height: 1.55; color: #6B6964;">{{t.diaP}}</p>
+    <a class="btn btn-main" href="#contact">{{t.diaB1}}</a>
+  </section>
+
+  <section id="contact" aria-labelledby="m-contact" style="margin: 48px 20px 120px; display: flex; flex-direction: column; gap: 12px;">
+    <p class="eyebrow">{{t.contactEy}}</p>
+    <h2 id="m-contact" style="margin: 0; font-size: 28px; line-height: 1.1; font-weight: 300; letter-spacing: -0.02em;">{{t.contactH}}</h2>
+    <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600;">{{t.nom}}<input type="text" style="min-height: 52px; border: 1px solid #E4E2DC; border-radius: 14px; padding: 0 14px; font: inherit; font-weight: 400; font-size: 16px;"></label>
+    <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600;">{{t.tel}}<input type="tel" dir="ltr" style="min-height: 52px; border: 1px solid #E4E2DC; border-radius: 14px; padding: 0 14px; font: inherit; font-weight: 400; font-size: 16px;"></label>
+    <button type="button" class="btn btn-main">{{t.rappel}}</button>
+  </section>
+
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; z-index: 6; padding: 10px 12px 18px; background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); border-top: 1px solid #ECEAE5; display: flex; gap: 8px;">
+    <a class="btn btn-line" href="#contact" style="flex: 1;">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.6l1.3-1.2 2 1-1 2c-3.6 0-7.8-4.2-7.8-7.8l2-1 1 2z"/></svg>
+      {{t.whatsapp}}
+    </a>
+    <a class="btn btn-gold" href="#contact" style="flex: 1;">{{t.rdv}}</a>
+  </div>
+</div>
+</script>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":3220}}'>
+function lireLangue() { try { const v = window.localStorage.getItem('dp-lang'); return v === 'ar' || v === 'en' ? v : 'fr'; } catch (e) { return 'fr'; } }
+function garderLangue(l) { try { window.localStorage.setItem('dp-lang', l); } catch (e) {} }
+const T = {
+  fr: {
+    langAria: "Langue", atoutsAria: "Atouts",
+    projets: "Projets", rechercher: "Rechercher", visite: "Visite 360°", diaspora: "Diaspora", espace: "Espace client",
+    rdvLong: "Prendre rendez-vous", rdv: "Prendre RDV", whatsapp: "WhatsApp",
+    badge: "[XX] logements disponibles",
+    h1: "Visitez votre appartement avant qu'il soit construit.",
+    sub: "Plans 2D, visite 360° et disponibilité en temps réel.",
+    cta1: "Choisir mon appartement", cta2: "Voir la visite 360°",
+    small: "Option gratuite 72 h · Réponse en moins de 2 h",
+    a1: "Plan de masse en direct", a2: "Visite 360° et VR", a3: "Paiement échelonné", a4: "Garantie FGCMPI",
+    parcoursEy: "Votre parcours", parcoursH: "Du premier clic à la remise des clés",
+    etapes: [
+      ["Choisissez sur le plan", "Bloc, étage, appartement libre, en direct."],
+      ["Visitez en 360°", "Sur votre téléphone, ou avec un casque au bureau."],
+      ["Réservez, payez en plusieurs fois", "Option gratuite 72 h, échéancier clair."],
+      ["Suivez votre chantier", "Photos datées chaque mois dans votre espace."]
+    ],
+    visiteEy: "Visite virtuelle", visiteH: "Toute la résidence, dans votre poche", cap: "Visite 360° du séjour",
+    projEy: "Nos projets", projH: "Résidences en cours",
+    rendu: "Rendu · Résidence", resName: "Nom de la résidence", lieu: "[Commune] · dès [prix] DA",
+    diaEy: "Diaspora", diaH: "Vous vivez à l'étranger ?", diaP: "Visite en visio, signature par procuration, prix indicatif en euros.", diaB1: "Réserver une visio",
+    contactEy: "Contact", contactH: "On vous rappelle en moins de 2 heures", nom: "Nom", tel: "Téléphone", rappel: "Être rappelé"
+  },
+  en: {
+    langAria: "Language", atoutsAria: "Highlights",
+    projets: "Projects", rechercher: "Search", visite: "360° tour", diaspora: "Diaspora", espace: "Client area",
+    rdvLong: "Book an appointment", rdv: "Book a visit", whatsapp: "WhatsApp",
+    badge: "[XX] homes available",
+    h1: "Tour your apartment before it is built.",
+    sub: "2D plans, 360° tour and real-time availability.",
+    cta1: "Choose my apartment", cta2: "Watch the 360° tour",
+    small: "Free 72-hour hold · Reply within 2 hours",
+    a1: "Live site plan", a2: "360° and VR tour", a3: "Instalment payments", a4: "FGCMPI guarantee",
+    parcoursEy: "Your journey", parcoursH: "From first click to handing over the keys",
+    etapes: [
+      ["Pick on the plan", "Block, floor, free apartment, live."],
+      ["Tour in 360°", "On your phone, or with a headset at the office."],
+      ["Book, pay in instalments", "Free 72-hour hold, clear payment plan."],
+      ["Follow construction", "Dated photos every month in your client area."]
+    ],
+    visiteEy: "Virtual tour", visiteH: "The whole residence, in your pocket", cap: "360° tour of the living room",
+    projEy: "Our projects", projH: "Current residences",
+    rendu: "Render · Residence", resName: "Residence name", lieu: "[Town] · from [price] DZD",
+    diaEy: "Diaspora", diaH: "Living abroad?", diaP: "Video tour, signing by power of attorney, indicative price in euros.", diaB1: "Book a video call",
+    contactEy: "Contact", contactH: "We call you back within 2 hours", nom: "Name", tel: "Phone", rappel: "Call me back"
+  },
+  ar: {
+    langAria: "اللغة", atoutsAria: "المزايا",
+    projets: "المشاريع", rechercher: "البحث", visite: "جولة 360°", diaspora: "الجالية", espace: "فضاء الزبون",
+    rdvLong: "احجز موعدًا", rdv: "احجز موعدًا", whatsapp: "واتساب",
+    badge: "[XX] مسكنًا متاحًا",
+    h1: "زوروا شقتكم قبل أن تُبنى.",
+    sub: "مخططات ثنائية الأبعاد، جولة 360° وتوفّر في الوقت الحقيقي.",
+    cta1: "اختر شقتي", cta2: "شاهد جولة 360°",
+    small: "حجز مؤقت مجاني 72 ساعة · رد في أقل من ساعتين",
+    a1: "مخطط الكتلة مباشرة", a2: "جولة 360° وواقع افتراضي", a3: "دفع بالتقسيط", a4: "ضمان FGCMPI",
+    parcoursEy: "مساركم", parcoursH: "من أول نقرة إلى تسليم المفاتيح",
+    etapes: [
+      ["اختاروا على المخطط", "العمارة، الطابق، الشقة المتاحة، مباشرة."],
+      ["زوروا بتقنية 360°", "على هاتفكم، أو بخوذة في المكتب."],
+      ["احجزوا وادفعوا بالتقسيط", "حجز مؤقت مجاني 72 ساعة، وجدول دفع واضح."],
+      ["تابعوا ورشتكم", "صور مؤرّخة كل شهر في فضائكم."]
+    ],
+    visiteEy: "الجولة الافتراضية", visiteH: "الإقامة كاملة في جيبكم", cap: "جولة 360° في الصالون",
+    projEy: "مشاريعنا", projH: "الإقامات الجارية",
+    rendu: "تصوّر · الإقامة", resName: "اسم الإقامة", lieu: "[البلدية] · ابتداءً من [السعر] دج",
+    diaEy: "الجالية", diaH: "تعيشون في الخارج؟", diaP: "زيارة بالفيديو، توقيع بالوكالة، وسعر تقريبي باليورو.", diaB1: "احجزوا مكالمة فيديو",
+    contactEy: "اتصل بنا", contactH: "نتصل بكم في أقل من ساعتين", nom: "الاسم", tel: "الهاتف", rappel: "اتصلوا بي"
+  }
+};
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { menu: false, lang: lireLangue() };
+  }
+  renderVals() {
+    const m = this.state.menu;
+    const lang = this.state.lang;
+    const t = T[lang];
+    const arFont = "'IBM Plex Sans Arabic', Inter, system-ui, sans-serif";
+    const defs = [['fr', 'FR'], ['ar', 'عربي'], ['en', 'EN']];
+    const langs = defs.map(([code, label]) => {
+      const on = code === lang;
+      return {
+        code, label, on: on ? 'true' : 'false',
+        bg: on ? '#111111' : '#FFFFFF', fg: on ? '#FFFFFF' : '#111111', bd: on ? '#111111' : '#E4E2DC',
+        font: code === 'ar' ? arFont : 'Inter, sans-serif',
+        pick: () => { garderLangue(code); this.setState({ lang: code }); }
+      };
+    });
+    const idx = defs.findIndex((d) => d[0] === lang);
+    const next = defs[(idx + 1) % 3];
+    const pcts = ['60%', '85%', '10%'];
+    return {
+      t, langs, lang,
+      dir: lang === 'ar' ? 'rtl' : 'ltr',
+      font: lang === 'ar' ? arFont : "Inter, 'IBM Plex Sans Arabic', system-ui, sans-serif",
+      nextLabel: next[1], nextFont: next[0] === 'ar' ? arFont : 'Inter, sans-serif',
+      nextLang: () => { garderLangue(next[0]); this.setState({ lang: next[0] }); },
+      etapes: t.etapes.map((e, i) => ({ n: '0' + (i + 1), h: e[0], p: e[1] })),
+      residences: [0, 1, 2].map((i) => ({ rendu: t.rendu + ' ' + (i + 1), nom: '[' + t.resName + ' ' + (i + 1) + ']', lieu: t.lieu, pct: pcts[i] })),
+      menu: m,
+      menuAria: m ? 'true' : 'false',
+      menuFerme: !m,
+      toggleMenu: () => this.setState({ menu: !m })
+    };
+  }
+}
+</script>
+</body>
+</html>

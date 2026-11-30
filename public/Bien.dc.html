@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche appartement · Derriche Promotion</title>
+<link rel="icon" href="logo.jpg">
+<script src="dp-runtime.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script type="text/x-dp-template">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#8A6A1F}a:hover{color:#5A430E}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-sizing:border-box}
+.btn-main{background:#111111;color:#FFFFFF;box-shadow:0 8px 24px rgba(17,17,17,0.22), inset 0 1px 0 rgba(255,255,255,0.12)}.btn-main:hover{background:#2A2620;color:#FFFFFF}
+.btn-line{background:#FFFFFF;color:#111111;border:1px solid #E4E2DC;box-shadow:0 4px 14px rgba(17,17,17,0.06)}.btn-line:hover{background:#FAF9F6;color:#111111}
+.btn-gold{background:#C9A24A;color:#111111}.btn-gold:hover{background:#B38D36;color:#111111}
+.ph{display:flex;align-items:center;justify-content:center;background:#EEEDEA;color:#5E5C57;font-size:14px;text-align:center;padding:16px;box-sizing:border-box;white-space:pre-line}
+.navlink{color:#5E5C57;text-decoration:none;font-size:14px;font-weight:500;padding:12px 2px}
+.navlink:hover{color:#111111}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:14px;color:#6B6964;margin:0}
+.eyebrow::before{content:"";width:32px;height:1px;background:#C9C6BE}
+.mono{font-family:'JetBrains Mono', ui-monospace, monospace}
+.tab{min-height:44px;padding:0 18px;border-radius:12px;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.chip{min-height:44px;padding:0 16px;border-radius:12px;font-family:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.room{border:1.5px solid #2A2826;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;text-align:center;background:#FFFFFF}
+.lang{min-height:44px;min-width:44px;border:0;border-radius:10px;background:transparent;cursor:pointer;font-size:13px;padding:0 8px}
+.lang:hover{background:#F2F1ED}
+[dir=rtl] .flip{display:inline-block;transform:scaleX(-1)}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0 !important;font-weight:400 !important;line-height:1.3 !important}
+[dir=rtl] .mono{font-family:'IBM Plex Sans Arabic', ui-monospace, monospace}
+
+.burger{display:none;width:54px;height:54px;border-radius:16px;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
+.mmenu{display:none}
+.mlink{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 4px;border-bottom:1px solid #ECEAE5;color:#111111;text-decoration:none;font-size:18px;font-weight:400}
+.mlang{flex:1;min-height:44px;border-radius:12px;font-size:15px;font-weight:600;cursor:pointer}
+@media (max-width: 900px){
+  .nav-desk,.act-desk{display:none !important}
+  .burger{display:flex}
+  .mmenu{display:flex}
+  header.hd{flex-wrap:nowrap !important;justify-content:space-between;padding:0 !important}
+  .hd-mid{display:none !important}
+  h1{font-size:40px !important;line-height:1.1 !important}
+  h2{font-size:30px !important;line-height:1.15 !important}
+  .hero{min-height:0 !important}
+  .hero-inner{padding:120px 20px 32px !important}
+  .sec{padding-top:64px !important;padding-bottom:64px !important}
+  .etage{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px !important}
+  .etage>span:first-child{grid-column:1/-1;width:auto !important}
+  .lot{min-width:0 !important}
+  .row{display:grid !important;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px !important;padding:12px 16px !important}
+  .row>span{min-width:0 !important;text-align:start !important}
+  .row>span:nth-child(2),.row>span:nth-child(4){justify-self:end;text-align:end !important}
+  .avatar{display:none !important}
+  .lang{min-width:38px !important;padding:0 4px !important}
+  .toolbar{width:100%;justify-content:space-between}
+}
+
+header.hd{background:transparent !important;border:0 !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;padding:0 !important;gap:10px !important}
+.chipz{background:rgba(255,255,255,0.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #ECEAE5;border-radius:16px;box-shadow:0 8px 24px rgba(17,17,17,0.08);box-sizing:border-box}
+</style>
+</helmet>
+<div dir="{{dir}}" lang="{{lang}}" style="font-family: {{font}}; color: #111111; width: 100%;">
+
+  <div style="position: sticky; top: 16px; z-index: 10; padding: 0 24px; height: 0;">
+    <header class="hd" style="max-width: 1160px; margin: 0 auto; background: rgba(255,255,255,0.82); backdrop-filter: blur(14px); border: 1px solid #ECEAE5; border-radius: 18px; box-shadow: 0 10px 30px rgba(17,17,17,0.08); padding: 8px 10px 8px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px;">
+      <a class="chipz" href="Main.dc.html" dir="ltr" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #111111; padding: 6px 16px 6px 6px; min-height: 54px;">
+        <img src="logo.jpg" alt="Logo Derriche Promotion" style="width: 40px; height: 40px; border-radius: 10px; object-fit: cover; display: block;">
+        <span style="font-size: 19px; font-weight: 500; letter-spacing: -0.01em; font-family: Inter, sans-serif;">Derriche<span style="color: #8A6A1F;">Promotion</span></span>
+      </a>
+      <span class="nav-desk" style="flex: 1 1 0; display: flex; justify-content: center; min-width: 0;"><nav class="chipz" aria-label="{{t.navAria}}" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; padding: 2px 22px; min-height: 54px; align-items: center;">
+        <a class="navlink" href="Projet.dc.html">{{t.projets}}</a>
+        <a class="navlink" href="Recherche.dc.html">{{t.rechercher}}</a>
+        <a class="navlink" href="Main.dc.html#visite">{{t.visite}}</a>
+        <a class="navlink" href="Main.dc.html#diaspora">{{t.diaspora}}</a>
+        <a class="navlink" href="Main.dc.html#contact">{{t.contact}}</a>
+      </nav></span>
+      <div class="act-desk" style="display: flex; align-items: center; gap: 10px;">
+        <div class="chipz" role="group" aria-label="{{t.langAria}}" dir="ltr" style="display: flex; gap: 2px; padding: 4px; min-height: 54px; align-items: center;">
+          <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
+            <button type="button" class="lang" lang="{{l.code}}" aria-pressed="{{l.on}}" onClick="{{ l.pick }}" style="color: {{l.fg}}; font-weight: {{l.fw}}; font-family: {{l.font}}; box-shadow: {{l.ring}};">{{l.label}}</button>
+          </sc-for>
+        </div>
+        <a class="btn btn-gold" href="#rdv" style="min-height: 54px; padding: 0 22px; border-radius: 16px; box-shadow: 0 8px 24px rgba(17,17,17,0.10);">{{t.rdv}}</a>
+      </div>
+      <button type="button" class="burger chipz" onClick="{{ toggleMenu }}" aria-expanded="{{menuAria}}" aria-label="Menu">
+        <sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></sc-if>
+        <sc-if value="{{ menuFerme }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></sc-if>
+      </button>
+    </header>
+    <sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}">
+      <nav class="mmenu" aria-label="Menu" style="max-width: 1160px; margin: 8px auto 0; background: #FFFFFF; border: 1px solid #ECEAE5; border-radius: 18px; box-shadow: 0 20px 40px rgba(17,17,17,0.12); padding: 6px 18px 18px; flex-direction: column;">
+        <a class="mlink" href="Projet.dc.html" onClick="{{ closeMenu }}">{{t.projets}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="Recherche.dc.html" onClick="{{ closeMenu }}">{{t.rechercher}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="Main.dc.html#visite" onClick="{{ closeMenu }}">{{t.visite}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="Main.dc.html#diaspora" onClick="{{ closeMenu }}">{{t.diaspora}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="Main.dc.html#contact" onClick="{{ closeMenu }}">{{t.contact}} <span class="flip" aria-hidden="true">→</span></a>
+        <div role="group" aria-label="{{t.langAria}}" dir="ltr" style="display: flex; gap: 8px; margin: 14px 0;">
+          <sc-for list="{{ mlangs }}" as="ml" hint-placeholder-count="3">
+            <button type="button" class="mlang" lang="{{ml.code}}" aria-pressed="{{ml.on}}" onClick="{{ ml.pick }}" style="border: 1px solid {{ml.bd}}; background: {{ml.bg}}; color: {{ml.fg}}; font-family: {{ml.font}};">{{ml.label}}</button>
+          </sc-for>
+        </div>
+        <a class="btn btn-gold" href="#rdv" onClick="{{ closeMenu }}" style="width: 100%;">{{t.rdv}}</a>
+      </nav>
+    </sc-if>
+  </div>
+
+  <div style="max-width: 1160px; margin: 0 auto; padding: 128px 24px 0;">
+    <p class="eyebrow" style="margin: 0 0 16px;"><a href="Main.dc.html" style="color: #6B6964;">{{t.accueil}}</a> / <a href="Projet.dc.html" style="color: #6B6964;">{{t.nomRes}}</a> / <span class="mono" dir="ltr">A-203</span></p>
+    <h1 style="margin: 0; font-size: 60px; line-height: 1.04; font-weight: 300; letter-spacing: -0.035em;">{{t.h1}}</h1>
+    <p style="margin: 8px 0 0; font-size: 17px; color: #6B6964;">{{t.sousTitre}}</p>
+  </div>
+
+  <div style="max-width: 1160px; margin: 0 auto; padding: 24px 24px 0; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start;">
+
+    <main style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
+      <div role="tablist" aria-label="{{t.modes}}" style="display: flex; flex-wrap: wrap; gap: 8px;">
+        <sc-for list="{{ tabs }}" as="tb" hint-placeholder-count="5">
+          <button type="button" role="tab" class="tab" aria-selected="{{tb.on}}" onClick="{{ tb.pick }}" style="background: {{tb.bg}}; color: {{tb.fg}}; border: {{tb.border}};">{{tb.label}}</button>
+        </sc-for>
+      </div>
+
+      <div role="tabpanel" style="border-radius: 24px; overflow: hidden; border: 1px solid #ECEAE5;">
+        <sc-if value="{{ show.photos }}" hint-placeholder-val="{{ true }}">
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 8px; padding: 8px;">
+            <div class="ph" style="height: 360px; grid-column: span 2; border-radius: 10px;">{{t.phSejour}}</div>
+            <div style="display: grid; gap: 8px;"><div class="ph" style="height: 176px; border-radius: 10px;">{{t.phCuisine}}</div><div class="ph" style="height: 176px; border-radius: 10px;">{{t.phChambre}}</div></div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ show.plan }}" hint-placeholder-val="{{ false }}">
+          <div style="padding: 24px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; background: #FAF8F3;">
+            <div dir="ltr" style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: 1.4fr 1fr 1fr; grid-template-rows: 150px 110px 130px; gap: 0; position: relative;">
+              <div class="room" style="grid-row: span 2;"><strong>{{t.p.sejour}}</strong><span>[XX] m²</span></div>
+              <div class="room"><strong>{{t.p.ch1}}</strong><span>[XX] m²</span></div>
+              <div class="room"><strong>{{t.p.ch2}}</strong><span>[XX] m²</span></div>
+              <div class="room"><strong>{{t.p.hall}}</strong><span>[X] m²</span></div>
+              <div class="room"><strong>{{t.p.sdb}}</strong><span>[X] m²</span></div>
+              <div class="room"><strong>{{t.p.cuisine}}</strong><span>[XX] m²</span></div>
+              <div class="room"><strong>{{t.p.wc}}</strong><span>[X] m²</span></div>
+              <div class="room" style="border-style: dashed;"><strong>{{t.p.sechoir}}</strong><span>[X] m²</span></div>
+              <div class="room" style="grid-column: span 3; height: 56px; border-style: dashed; background: #F1EADB;"><strong>{{t.p.balcon}}</strong></div>
+            </div>
+            <div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 12px; font-size: 15px;">
+              <div style="display: flex; align-items: center; gap: 10px;"><span aria-hidden="true" style="width: 36px; height: 36px; border: 2px solid #111111; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700;">N</span><span>{{t.oriente}}</span></div>
+              <p style="margin: 0; color: #6B6964; line-height: 1.5;">{{t.planNote}}</p>
+              <a class="btn btn-line" href="#plan">{{t.telecharger}}</a>
+            </div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ show.v360 }}" hint-placeholder-val="{{ false }}">
+          <div style="height: 440px; background: #1C1914; color: #F2EBDD; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; padding: 24px; box-sizing: border-box;">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#D9B865" stroke-width="1.5" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="4"/><path d="M12 3v18M3 12h2M19 12h2"/></svg>
+            <strong style="font-size: 20px;">{{t.v360H}}</strong>
+            <span style="font-size: 15px; color: #CFC6B4; max-width: 460px;">{{t.v360P}}</span>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;"><button type="button" class="btn btn-main">{{t.commencer}}</button><button type="button" class="btn" style="background: transparent; color: #F2EBDD; border: 1.5px solid #F2EBDD;">{{t.modeVR}}</button></div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ show.v3d }}" hint-placeholder-val="{{ false }}">
+          <div class="ph" style="height: 440px;">{{t.ph3d}}</div>
+        </sc-if>
+
+        <sc-if value="{{ show.vue }}" hint-placeholder-val="{{ false }}">
+          <div class="ph" style="height: 440px;">{{t.phVue}}</div>
+        </sc-if>
+      </div>
+
+      <section aria-labelledby="carac-titre" style="display: flex; flex-direction: column; gap: 12px; margin-top: 12px;">
+        <h2 id="carac-titre" style="margin: 0; font-size: 38px; font-weight: 300; letter-spacing: -0.03em;">{{t.caracH}}</h2>
+        <dl style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 0 32px; font-size: 15px;">
+          <sc-for list="{{ carac }}" as="c" hint-placeholder-count="6">
+            <div style="display: flex; justify-content: space-between; padding: 12px 0; border-bottom: 1px solid #ECEAE5;"><dt style="color: #6B6964;">{{c.a}}</dt><dd style="margin: 0; font-weight: 600;">{{c.b}}</dd></div>
+          </sc-for>
+        </dl>
+      </section>
+
+      <section aria-labelledby="simu-titre" style="display: flex; flex-direction: column; gap: 16px; margin-top: 12px; padding: 24px; background: #F7F6F3; border-radius: 24px;">
+        <h2 id="simu-titre" style="margin: 0; font-size: 38px; font-weight: 300; letter-spacing: -0.03em;">{{t.simuH}}</h2>
+        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; max-width: 320px;">{{t.prixLabel}}
+          <input type="text" inputmode="numeric" dir="ltr" value="{{ prixTexte }}" onChange="{{ setPrix }}" style="min-height: 48px; border: 1px solid #C9C0AE; border-radius: 8px; padding: 0 12px; font: inherit; font-weight: 400; background: #FFFFFF;">
+        </label>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <span style="font-size: 14px; font-weight: 600;">{{t.apportLabel}}</span>
+          <div role="group" aria-label="{{t.apport}}" style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <sc-for list="{{ apports }}" as="a" hint-placeholder-count="3">
+              <button type="button" class="chip" aria-pressed="{{a.on}}" onClick="{{ a.pick }}" style="background: {{a.bg}}; color: {{a.fg}}; border: 1px solid #D9D6CF;">{{a.label}}</button>
+            </sc-for>
+          </div>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px;">
+          <span style="font-size: 14px; font-weight: 600;">{{t.dureeLabel}}</span>
+          <div role="group" aria-label="{{t.duree}}" style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <sc-for list="{{ durees }}" as="d" hint-placeholder-count="3">
+              <button type="button" class="chip" aria-pressed="{{d.on}}" onClick="{{ d.pick }}" style="background: {{d.bg}}; color: {{d.fg}}; border: 1px solid #D9D6CF;">{{d.label}}</button>
+            </sc-for>
+          </div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 24px; padding-top: 16px; border-top: 1px solid #ECEAE5;">
+          <div style="display: flex; flex-direction: column; gap: 4px;"><span style="font-size: 14px; color: #6B6964;">{{t.apport}}</span><strong class="mono" style="font-size: 24px; font-weight: 500;"><bdi dir="ltr">{{apportDA}}</bdi> {{t.da}}</strong></div>
+          <div style="display: flex; flex-direction: column; gap: 4px;"><span style="font-size: 14px; color: #6B6964;">{{t.parMois}}</span><strong class="mono" style="font-size: 24px; font-weight: 500; color: #8A6A1F;"><bdi dir="ltr">{{mensuel}}</bdi> {{t.da}}</strong></div>
+        </div>
+        <p style="margin: 0; font-size: 13px; color: #6B6964;">{{t.simuNote}}</p>
+      </section>
+    </main>
+
+    <aside style="flex: 1 1 320px; min-width: 0; position: sticky; top: 16px; border: 1px solid #ECEAE5; border-radius: 24px; padding: 24px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF; box-shadow: 0 6px 24px rgba(0,0,0,0.06);">
+      <span style="align-self: flex-start; font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: #E3F1E4; color: #1E5B22;">{{t.disponible}}</span>
+      <div style="display: flex; flex-direction: column; gap: 2px;"><strong class="mono" style="font-size: 30px; font-weight: 500;">{{t.prix}}</strong><span style="font-size: 14px; color: #6B6964;">{{t.prixM2}}</span></div>
+      <dl style="margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 14px;">
+        <dt style="color: #6B6964;">{{t.surface}}</dt><dd style="margin: 0; font-weight: 600;">[XX] m²</dd>
+        <dt style="color: #6B6964;">{{t.livraison}}</dt><dd style="margin: 0; font-weight: 600;">{{t.trimestre}}</dd>
+        <dt style="color: #6B6964;">{{t.chantier}}</dt><dd style="margin: 0; font-weight: 600;">{{t.realise}}</dd>
+      </dl>
+      <a class="btn btn-gold" id="rdv" href="#rdv">{{t.option}}</a>
+      <a class="btn btn-line" href="#rdv">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.6l1.3-1.2 2 1-1 2c-3.6 0-7.8-4.2-7.8-7.8l2-1 1 2z"/></svg>
+        {{t.question}}
+      </a>
+      <a class="btn btn-line" href="#rdv">{{t.visiter}}</a>
+      <p style="margin: 0; font-size: 13px; color: #6B6964; line-height: 1.5;">{{t.optionNote}}</p>
+      <div style="display: flex; gap: 8px;">
+        <button type="button" class="btn btn-line" style="flex: 1; min-height: 44px; font-size: 14px; padding: 0 12px;">{{t.favoris}}</button>
+        <button type="button" class="btn btn-line" style="flex: 1; min-height: 44px; font-size: 14px; padding: 0 12px;">{{t.comparer}}</button>
+      </div>
+    </aside>
+  </div>
+
+  <section aria-labelledby="sim-titre" style="max-width: 1160px; margin: 0 auto; padding: 56px 24px 72px;">
+    <h2 id="sim-titre" style="margin: 0 0 20px; font-size: 38px; font-weight: 300; letter-spacing: -0.03em;">{{t.similairesH}}</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 20px;">
+      <sc-for list="{{ similaires }}" as="s" hint-placeholder-count="3">
+        <a href="Bien.dc.html" style="display: flex; flex-direction: column; border: 1px solid #ECEAE5; border-radius: 20px; overflow: hidden; text-decoration: none; color: #111111;"><div class="ph" style="height: 160px;">{{s.ph}}</div><div style="padding: 16px; display: flex; flex-direction: column; gap: 4px;"><strong>{{s.titre}}</strong><span style="font-size: 14px; color: #6B6964;">{{s.info}}</span></div></a>
+      </sc-for>
+    </div>
+  </section>
+</div>
+</script>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2700}}'>
+const AR_FONT = "'IBM Plex Sans Arabic', Inter, system-ui, sans-serif";
+function lireLangue() { try { const v = window.localStorage.getItem('dp-lang'); return v === 'ar' || v === 'en' ? v : 'fr'; } catch (e) { return 'fr'; } }
+function garderLangue(l) { try { window.localStorage.setItem('dp-lang', l); } catch (e) {} }
+const T = {
+  fr: {
+    navAria: "Navigation principale", langAria: "Langue", projets: "Projets", rechercher: "Rechercher", visite: "Visite 360°", diaspora: "Diaspora", contact: "Contact", rdv: "Prendre RDV", accueil: "Accueil",
+    nomRes: "[Nom de la résidence]", h1: "Appartement F3 · Bloc A · 2e étage", sousTitre: "[Nom de la résidence], [Commune] · lot A-203 · livraison [T? 20??]",
+    modes: "Modes d'affichage", tabs: ["Photos et rendus", "Plan 2D", "Visite 360°", "Vue 3D", "Vue du balcon"],
+    phSejour: "Rendu 3D · séjour (jour)", phCuisine: "Rendu · cuisine", phChambre: "Rendu · chambre parentale",
+    p: { sejour: "Séjour", ch1: "Chambre 1", ch2: "Chambre 2", hall: "Hall", sdb: "Salle de bain", cuisine: "Cuisine", wc: "WC", sechoir: "Séchoir", balcon: "Balcon · [X] m²" },
+    oriente: "Séjour orienté [sud]", planNote: "Plan type indicatif. Le plan coté de l'architecte remplacera ce schéma.", telecharger: "Télécharger le plan (PDF)",
+    v360H: "Visite 360° de l'appartement témoin", v360P: "Faites glisser pour regarder autour de vous ; cliquez les flèches pour passer d'une pièce à l'autre.", commencer: "Commencer la visite", modeVR: "Mode VR (casque ou carton)",
+    ph3d: "Maquette 3D sans plafond (« maison de poupée »)\nFaites tourner à la souris ou au doigt · fichier glTF de l'architecte",
+    phVue: "Photo drone prise à la hauteur réelle du 2e étage\nVue depuis le balcon",
+    caracH: "Caractéristiques", carac: [["Type", "F3 · 3 pièces"], ["Surface habitable", "[XX] m²"], ["Surface utile", "[XX] m²"], ["Étage", "2e sur 5, ascenseur"], ["Orientation", "[Sud]"], ["Parking", "[En option]"]],
+    simuH: "Simuler mon paiement", prixLabel: "Prix du logement (DA) · exemple", apportLabel: "Apport à la réservation", apport: "Apport", dureeLabel: "Reste payé en", duree: "Durée", mois: "mois", parMois: "Par mois", da: "DA",
+    simuNote: "Simulation indicative, sans frais de notaire. Le conseiller confirme l'échéancier exact ; crédit bancaire possible ([banques partenaires]).",
+    disponible: "Disponible", prix: "[prix] DA", prixM2: "soit [prix au m²] DA/m² · environ [€] € (indicatif)",
+    surface: "Surface", livraison: "Livraison", trimestre: "[T? 20??]", chantier: "Chantier", realise: "[XX] % réalisé",
+    option: "Poser une option gratuite", question: "Question sur WhatsApp", visiter: "Visiter (bureau, chantier, visio)",
+    optionNote: "L'option bloque ce logement pour vous pendant [72 h], sans engagement. Versements garantis par le FGCMPI.",
+    favoris: "Ajouter aux favoris", comparer: "Comparer",
+    similairesH: "Logements similaires disponibles", plan: "Plan", lot: "lot", bloc: "Bloc", etage: (f) => f === 1 ? "1er étage" : f + "e étage"
+  },
+  en: {
+    navAria: "Main navigation", langAria: "Language", projets: "Projects", rechercher: "Search", visite: "360° tour", diaspora: "Diaspora", contact: "Contact", rdv: "Book a visit", accueil: "Home",
+    nomRes: "[Residence name]", h1: "F3 apartment · Block A · 2nd floor", sousTitre: "[Residence name], [Town] · unit A-203 · delivery [Q? 20??]",
+    modes: "View modes", tabs: ["Photos and renders", "2D plan", "360° tour", "3D view", "Balcony view"],
+    phSejour: "3D render · living room (daytime)", phCuisine: "Render · kitchen", phChambre: "Render · main bedroom",
+    p: { sejour: "Living room", ch1: "Bedroom 1", ch2: "Bedroom 2", hall: "Hall", sdb: "Bathroom", cuisine: "Kitchen", wc: "WC", sechoir: "Drying room", balcon: "Balcony · [X] m²" },
+    oriente: "Living room facing [south]", planNote: "Indicative typical plan. The architect's dimensioned plan will replace this sketch.", telecharger: "Download the plan (PDF)",
+    v360H: "360° tour of the show apartment", v360P: "Drag to look around; click the arrows to move from room to room.", commencer: "Start the tour", modeVR: "VR mode (headset or cardboard)",
+    ph3d: "3D model without ceiling (“dollhouse”)\nRotate with mouse or finger · architect's glTF file",
+    phVue: "Drone photo taken at the real height of the 2nd floor\nView from the balcony",
+    caracH: "Features", carac: [["Type", "F3 · 3 rooms"], ["Living area", "[XX] m²"], ["Usable area", "[XX] m²"], ["Floor", "2nd of 5, lift"], ["Orientation", "[South]"], ["Parking", "[Optional]"]],
+    simuH: "Simulate my payments", prixLabel: "Home price (DZD) · example", apportLabel: "Down payment at booking", apport: "Down payment", dureeLabel: "Balance paid over", duree: "Duration", mois: "months", parMois: "Per month", da: "DZD",
+    simuNote: "Indicative simulation, excluding notary fees. Your advisor confirms the exact payment plan; bank loans possible ([partner banks]).",
+    disponible: "Available", prix: "[price] DZD", prixM2: "i.e. [price per m²] DZD/m² · about €[€] (indicative)",
+    surface: "Area", livraison: "Delivery", trimestre: "[Q? 20??]", chantier: "Construction", realise: "[XX]% complete",
+    option: "Place a free hold", question: "Ask on WhatsApp", visiter: "Visit (office, site, video)",
+    optionNote: "The hold reserves this home for you for [72 h], with no commitment. Payments guaranteed by FGCMPI.",
+    favoris: "Add to favourites", comparer: "Compare",
+    similairesH: "Similar homes available", plan: "Plan", lot: "unit", bloc: "Block", etage: (f) => ["", "1st", "2nd", "3rd", "4th", "5th"][f] + " floor"
+  },
+  ar: {
+    navAria: "القائمة الرئيسية", langAria: "اللغة", projets: "المشاريع", rechercher: "البحث", visite: "جولة 360°", diaspora: "الجالية", contact: "اتصل بنا", rdv: "احجز موعدًا", accueil: "الرئيسية",
+    nomRes: "[اسم الإقامة]", h1: "شقة F3 · العمارة A · الطابق 2", sousTitre: "[اسم الإقامة]، [البلدية] · الشقة A-203 · التسليم [الفصل ? 20??]",
+    modes: "طرق العرض", tabs: ["صور وتصاميم", "مخطط ثنائي الأبعاد", "جولة 360°", "عرض ثلاثي الأبعاد", "المنظر من الشرفة"],
+    phSejour: "تصوّر ثلاثي الأبعاد · الصالون (نهارًا)", phCuisine: "تصوّر · المطبخ", phChambre: "تصوّر · غرفة النوم الرئيسية",
+    p: { sejour: "الصالون", ch1: "غرفة 1", ch2: "غرفة 2", hall: "البهو", sdb: "الحمّام", cuisine: "المطبخ", wc: "المرحاض", sechoir: "المجفّف", balcon: "الشرفة · [X] م²" },
+    oriente: "الصالون باتجاه [الجنوب]", planNote: "مخطط نموذجي تقريبي. سيحلّ محلّه المخطط المفصّل للمهندس المعماري.", telecharger: "تحميل المخطط (PDF)",
+    v360H: "جولة 360° في الشقة النموذجية", v360P: "اسحبوا للنظر حولكم، وانقروا على الأسهم للانتقال من غرفة إلى أخرى.", commencer: "ابدأ الجولة", modeVR: "وضع الواقع الافتراضي (خوذة أو كرتون)",
+    ph3d: "مجسّم ثلاثي الأبعاد دون سقف («بيت الدمى»)\nأديروه بالفأرة أو بالإصبع · ملف glTF من المهندس",
+    phVue: "صورة جوية مأخوذة على الارتفاع الحقيقي للطابق 2\nالمنظر من الشرفة",
+    caracH: "المواصفات", carac: [["النوع", "F3 · 3 غرف"], ["المساحة السكنية", "[XX] م²"], ["المساحة المفيدة", "[XX] م²"], ["الطابق", "2 من 5، مصعد"], ["الاتجاه", "[الجنوب]"], ["الموقف", "[اختياري]"]],
+    simuH: "احسبوا دفعاتكم", prixLabel: "سعر المسكن (دج) · مثال", apportLabel: "الدفعة الأولى عند الحجز", apport: "الدفعة الأولى", dureeLabel: "الباقي يُدفع على", duree: "المدة", mois: "شهرًا", parMois: "شهريًا", da: "دج",
+    simuNote: "حساب تقريبي دون رسوم الموثّق. يؤكّد المستشار جدول الدفع النهائي؛ القرض البنكي ممكن ([البنوك الشريكة]).",
+    disponible: "متاح", prix: "[السعر] دج", prixM2: "أي [سعر المتر] دج/م² · حوالي [€] يورو (تقريبي)",
+    surface: "المساحة", livraison: "التسليم", trimestre: "[الفصل ? 20??]", chantier: "الأشغال", realise: "أُنجز [XX] %",
+    option: "حجز مؤقت مجاني", question: "سؤال عبر واتساب", visiter: "زيارة (المكتب، الورشة، فيديو)",
+    optionNote: "الحجز المؤقت يخصّص لكم هذا المسكن لمدة [72 ساعة] دون التزام. الدفعات مضمونة من FGCMPI.",
+    favoris: "إضافة إلى المفضّلة", comparer: "مقارنة",
+    similairesH: "مساكن مشابهة متاحة", plan: "مخطط", lot: "الشقة", bloc: "العمارة", etage: (f) => "الطابق " + f
+  }
+};
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: 'photos', apport: 20, duree: 24, prix: 9500000, lang: lireLangue() };
+  }
+  fmt(n) {
+    return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  }
+  renderVals() {
+    const lang = this.state.lang;
+    const t = T[lang];
+    const langs = [['fr', 'FR'], ['ar', 'عربي'], ['en', 'EN']].map(([code, label]) => {
+      const on = code === lang;
+      return { code, label, on: on ? 'true' : 'false', fg: on ? '#111111' : '#6B6964', fw: on ? '700' : '500', font: code === 'ar' ? AR_FONT : 'Inter, sans-serif', ring: on ? 'inset 0 0 0 1.5px #111111' : 'none', pick: () => { garderLangue(code); this.setState({ lang: code }); } };
+    });
+    const tab = this.state.tab;
+    const ids = ['photos', 'plan', 'v360', 'v3d', 'vue'];
+    const tabs = ids.map((id, i) => {
+      const on = id === tab;
+      return { label: t.tabs[i], on: on ? 'true' : 'false', bg: on ? '#111111' : '#FFFFFF', fg: on ? '#FFFFFF' : '#3E3C38', border: on ? '1px solid #111111' : '1px solid #E4E2DC', pick: () => this.setState({ tab: id }) };
+    });
+    const show = { photos: tab === 'photos', plan: tab === 'plan', v360: tab === 'v360', v3d: tab === 'v3d', vue: tab === 'vue' };
+    const chip = (on) => ({ bg: on ? '#111111' : '#FFFFFF', fg: on ? '#FFFFFF' : '#111111' });
+    const apports = [10, 20, 30].map((p) => ({ label: p + ' %', on: p === this.state.apport ? 'true' : 'false', ...chip(p === this.state.apport), pick: () => this.setState({ apport: p }) }));
+    const durees = [12, 24, 36].map((m) => ({ label: m + ' ' + t.mois, on: m === this.state.duree ? 'true' : 'false', ...chip(m === this.state.duree), pick: () => this.setState({ duree: m }) }));
+    const prix = this.state.prix || 0;
+    const apportDA = prix * this.state.apport / 100;
+    const mensuel = (prix - apportDA) / this.state.duree;
+    const sims = [['F3', 'B', 3, 'B-302'], ['F3', 'A', 4, 'A-404'], ['F4', 'C', 2, 'C-202']];
+    return {
+      menu: !!this.state.menu, menuFerme: !this.state.menu, menuAria: this.state.menu ? 'true' : 'false',
+      toggleMenu: () => this.setState({ menu: !this.state.menu }), closeMenu: () => this.setState({ menu: false }),
+      mlangs: langs.map((x) => Object.assign({}, x, { bg: x.on === 'true' ? '#111111' : '#FFFFFF', fg: x.on === 'true' ? '#FFFFFF' : '#111111', bd: x.on === 'true' ? '#111111' : '#E4E2DC' })),
+      t, langs, lang, tabs, show, apports, durees,
+      dir: lang === 'ar' ? 'rtl' : 'ltr',
+      font: lang === 'ar' ? AR_FONT : "Inter, 'IBM Plex Sans Arabic', system-ui, sans-serif",
+      carac: t.carac.map((c) => ({ a: c[0], b: c[1] })),
+      similaires: sims.map((s) => ({ ph: t.plan + ' · ' + s[0] + ' ' + t.lot + ' ' + s[3], titre: s[0] + ' · ' + t.bloc + ' ' + s[1] + ' · ' + t.etage(s[2]), info: '[XX] m² · ' + t.prix })),
+      prixTexte: this.fmt(prix),
+      setPrix: (e) => { const v = Number(String(e.target.value).replace(/\D/g, '')); this.setState({ prix: v }); },
+      apportDA: this.fmt(apportDA), mensuel: this.fmt(mensuel)
+    };
+  }
+}
+</script>
+</body>
+</html>

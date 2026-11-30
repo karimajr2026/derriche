@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil · Derriche Promotion</title>
+<link rel="icon" href="logo.jpg">
+<script src="dp-runtime.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script type="text/x-dp-template">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#8A6A1F}a:hover{color:#5A430E}
+.pill{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-sizing:border-box}
+.pill-dark{background:#111111;color:#FFFFFF;box-shadow:0 8px 24px rgba(17,17,17,0.22), inset 0 1px 0 rgba(255,255,255,0.12)}.pill-dark:hover{background:#2A2620;color:#FFFFFF}
+.pill-light{background:#FFFFFF;color:#111111;border:1px solid #E4E2DC;box-shadow:0 4px 14px rgba(17,17,17,0.06)}.pill-light:hover{background:#FAF9F6;color:#111111}
+.pill-gold{background:#C9A24A;color:#111111}.pill-gold:hover{background:#B38D36;color:#111111}
+.ph{display:flex;align-items:center;justify-content:center;background:#EEEDEA;color:#5E5C57;font-size:14px;text-align:center;padding:16px;box-sizing:border-box}
+.navlink{color:#5E5C57;text-decoration:none;font-size:14px;font-weight:500;padding:12px 2px}
+.navlink:hover{color:#111111}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:14px;color:#6B6964;margin:0}
+.eyebrow::before{content:"";width:32px;height:1px;background:#C9C6BE}
+.mist{position:absolute;inset:0;background:radial-gradient(30% 28% at 56% 44%, rgba(201,162,74,0.60), rgba(201,162,74,0) 70%),radial-gradient(38% 42% at 14% 78%, rgba(201,162,74,0.30), rgba(201,162,74,0) 72%),radial-gradient(45% 50% at 85% 18%, rgba(40,36,30,0.12), rgba(40,36,30,0) 70%),radial-gradient(55% 45% at 30% 15%, rgba(255,255,255,0.95), rgba(255,255,255,0) 70%),radial-gradient(40% 40% at 75% 75%, rgba(255,255,255,0.9), rgba(255,255,255,0) 70%),#EFEDE8;background-size:140% 140%;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{0%{background-position:0% 0%}100%{background-position:100% 60%}}
+.card{background:#FFFFFF;border:1px solid #ECEAE5;border-radius:24px;box-shadow:0 1px 2px rgba(17,17,17,0.04)}
+.mono{font-family:'JetBrains Mono', ui-monospace, monospace}
+.speck{position:absolute;width:2px;height:2px;border-radius:1px;background:#D9B865;opacity:0.5}
+.lang{min-height:44px;min-width:44px;border:0;border-radius:10px;background:transparent;cursor:pointer;font-size:13px;padding:0 8px}
+.lang:hover{background:#F2F1ED}
+[dir=rtl] .flip{display:inline-block;transform:scaleX(-1)}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0 !important;font-weight:400 !important;line-height:1.3 !important}
+[dir=rtl] .mono{font-family:'IBM Plex Sans Arabic', ui-monospace, monospace}
+[dir=rtl] .flip{transform:scaleX(-1)}
+[dir=rtl] .text-start{text-align:right !important}
+
+.burger{display:none;width:54px;height:54px;border-radius:16px;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
+.mmenu{display:none}
+.mlink{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 4px;border-bottom:1px solid #ECEAE5;color:#111111;text-decoration:none;font-size:18px;font-weight:400}
+.mlang{flex:1;min-height:44px;border-radius:12px;font-size:15px;font-weight:600;cursor:pointer}
+@media (max-width: 900px){
+  .nav-desk,.act-desk{display:none !important}
+  .burger{display:flex}
+  .mmenu{display:flex}
+  header.hd{flex-wrap:nowrap !important;justify-content:space-between;padding:0 !important}
+  .hd-mid{display:none !important}
+  h1{font-size:40px !important;line-height:1.1 !important}
+  h2{font-size:30px !important;line-height:1.15 !important}
+  .hero{min-height:0 !important}
+  .hero-inner{padding:120px 20px 32px !important}
+  .sec{padding-top:64px !important;padding-bottom:64px !important}
+  .etage{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px !important}
+  .etage>span:first-child{grid-column:1/-1;width:auto !important}
+  .lot{min-width:0 !important}
+  .row{display:grid !important;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px !important;padding:12px 16px !important}
+  .row>span{min-width:0 !important;text-align:start !important}
+  .row>span:nth-child(2),.row>span:nth-child(4){justify-self:end;text-align:end !important}
+  .avatar{display:none !important}
+  .lang{min-width:38px !important;padding:0 4px !important}
+  .toolbar{width:100%;justify-content:space-between}
+}
+
+header.hd{background:transparent !important;border:0 !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;padding:0 !important;gap:10px !important}
+.chipz{background:rgba(255,255,255,0.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #ECEAE5;border-radius:16px;box-shadow:0 8px 24px rgba(17,17,17,0.08);box-sizing:border-box}
+</style>
+</helmet>
+<div dir="{{dir}}" lang="{{lang}}" style="font-family: {{font}}; color: #111111; width: 100%;">
+
+  <div style="position: sticky; top: 16px; z-index: 10; padding: 0 24px; height: 0;">
+    <header class="hd" style="max-width: 1160px; margin: 0 auto; background: rgba(255,255,255,0.82); backdrop-filter: blur(14px); border: 1px solid #ECEAE5; border-radius: 18px; box-shadow: 0 10px 30px rgba(17,17,17,0.08); padding: 8px 10px 8px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px;">
+      <a class="chipz" href="Main.dc.html" dir="ltr" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #111111; padding: 6px 16px 6px 6px; min-height: 54px;">
+        <img src="logo.jpg" alt="Logo Derriche Promotion" style="width: 40px; height: 40px; border-radius: 10px; object-fit: cover; display: block;">
+        <span style="font-size: 19px; font-weight: 500; letter-spacing: -0.01em; font-family: Inter, sans-serif;">Derriche<span style="color: #8A6A1F;">Promotion</span></span>
+      </a>
+      <span class="nav-desk" style="flex: 1 1 0; display: flex; justify-content: center; min-width: 0;"><nav class="chipz" aria-label="{{t.navAria}}" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; padding: 2px 22px; min-height: 54px; align-items: center;">
+        <a class="navlink" href="Projet.dc.html">{{t.projets}}</a>
+        <a class="navlink" href="#parcours">{{t.parcours}}</a>
+        <a class="navlink" href="#visite">{{t.visite}}</a>
+        <a class="navlink" href="#diaspora">{{t.diaspora}}</a>
+        <a class="navlink" href="#contact">{{t.contact}}</a>
+      </nav></span>
+      <div class="act-desk" style="display: flex; align-items: center; gap: 10px;">
+        <div class="chipz" role="group" aria-label="{{t.langAria}}" dir="ltr" style="display: flex; gap: 2px; padding: 4px; min-height: 54px; align-items: center;">
+          <sc-for list="{{ langs }}" as="l" hint-placeholder-count="3">
+            <button type="button" class="lang" lang="{{l.code}}" aria-pressed="{{l.on}}" onClick="{{ l.pick }}" style="color: {{l.fg}}; font-weight: {{l.fw}}; font-family: {{l.font}}; box-shadow: {{l.ring}};">{{l.label}}</button>
+          </sc-for>
+        </div>
+        <a class="navlink chipz" href="EspaceClient.dc.html" style="padding: 0 18px; min-height: 54px; display: flex; align-items: center;">{{t.espace}}</a>
+        <a class="pill pill-gold" href="#contact" style="min-height: 54px; padding: 0 22px; border-radius: 16px; box-shadow: 0 8px 24px rgba(17,17,17,0.10);">{{t.rdv}}</a>
+      </div>
+      <button type="button" class="burger chipz" onClick="{{ toggleMenu }}" aria-expanded="{{menuAria}}" aria-label="Menu">
+        <sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></sc-if>
+        <sc-if value="{{ menuFerme }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></sc-if>
+      </button>
+    </header>
+    <sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}">
+      <nav class="mmenu" aria-label="Menu" style="max-width: 1160px; margin: 8px auto 0; background: #FFFFFF; border: 1px solid #ECEAE5; border-radius: 18px; box-shadow: 0 20px 40px rgba(17,17,17,0.12); padding: 6px 18px 18px; flex-direction: column;">
+        <a class="mlink" href="Projet.dc.html" onClick="{{ closeMenu }}">{{t.projets}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="#parcours" onClick="{{ closeMenu }}">{{t.parcours}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="#visite" onClick="{{ closeMenu }}">{{t.visite}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="#diaspora" onClick="{{ closeMenu }}">{{t.diaspora}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="#contact" onClick="{{ closeMenu }}">{{t.contact}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="EspaceClient.dc.html">{{t.espace}} <span class="flip" aria-hidden="true">→</span></a>
+        <div role="group" aria-label="{{t.langAria}}" dir="ltr" style="display: flex; gap: 8px; margin: 14px 0;">
+          <sc-for list="{{ mlangs }}" as="ml" hint-placeholder-count="3">
+            <button type="button" class="mlang" lang="{{ml.code}}" aria-pressed="{{ml.on}}" onClick="{{ ml.pick }}" style="border: 1px solid {{ml.bd}}; background: {{ml.bg}}; color: {{ml.fg}}; font-family: {{ml.font}};">{{ml.label}}</button>
+          </sc-for>
+        </div>
+        <a class="pill pill-gold" href="#contact" onClick="{{ closeMenu }}" style="width: 100%;">{{t.rdv}}</a>
+      </nav>
+    </sc-if>
+  </div>
+
+  <section class="hero" aria-labelledby="hero-titre" style="position: relative; min-height: 860px; overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end;">
+    <div class="mist" aria-hidden="true"></div>
+    <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 220px; background: linear-gradient(rgba(255,255,255,0), #FFFFFF);"></div>
+    <div class="hero-inner" style="position: relative; max-width: 960px; margin: 0 auto; padding: 160px 24px 40px; display: flex; flex-direction: column; align-items: center; gap: 24px; text-align: center;">
+      <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,0.75); border: 1px solid #E4E2DC; font-size: 13px; color: #3E3C38;"><span style="width: 8px; height: 8px; border-radius: 4px; background: #2E7D32;"></span>{{t.badge}}</span>
+      <h1 id="hero-titre" style="margin: 0; font-size: 76px; line-height: 1.02; font-weight: 300; letter-spacing: -0.035em; color: #111111;">{{t.h1a}}<br>{{t.h1b}}</h1>
+      <p style="margin: 0; font-size: 19px; line-height: 1.55; color: #3E3C38; max-width: 620px;">{{t.sub}}</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 8px;">
+        <a class="pill pill-dark" href="Projet.dc.html">{{t.cta1}}
+          <svg class="flip" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="pill pill-light" href="#visite">
+          <svg class="flip" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A1F" stroke-width="2" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>
+          {{t.cta2}}
+        </a>
+      </div>
+      <p style="margin: 0; font-size: 13px; color: #6B6964;">{{t.small}}</p>
+    </div>
+    <div style="position: relative; border-top: 1px solid rgba(17,17,17,0.06); padding: 22px 24px;">
+      <ul aria-label="{{t.atoutsAria}}" style="list-style: none; margin: 0 auto; padding: 0; max-width: 1160px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; font-size: 15px; font-weight: 500; color: #6B6964;">
+        <li style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A1F" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18M12 3v18"/></svg>{{t.a1}}</li>
+        <li style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A1F" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="4"/><path d="M12 3v18"/></svg>{{t.a2}}</li>
+        <li style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A1F" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>{{t.a3}}</li>
+        <li style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A1F" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>{{t.a4}}</li>
+        <li style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A1F" stroke-width="1.8" aria-hidden="true"><path d="M3 20h18M6 20V9l6-5 6 5v11"/></svg>{{t.a5}}</li>
+        <li style="display: flex; align-items: center; gap: 8px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8A6A1F" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg>{{t.a6}}</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="parcours" aria-labelledby="parcours-titre" class="sec" style="background: #F7F6F3; padding: 112px 24px;">
+    <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+      <p class="eyebrow">{{t.parcoursEy}}</p>
+      <h2 id="parcours-titre" style="margin: 0; font-size: 56px; line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; color: #2A2826;">{{t.parcoursH}}</h2>
+      <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #6B6964; max-width: 620px;">{{t.parcoursP}}</p>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 24px; margin-top: 36px;">
+        <article class="card" style="padding: 32px; display: flex; flex-direction: column; gap: 24px;">
+          <div style="border: 1px solid #ECEAE5; border-radius: 14px; overflow: hidden; font-size: 13px;">
+            <div style="display: flex; justify-content: space-between; padding: 10px 14px; background: #FAF9F6; color: #6B6964;"><span>{{t.c1head}}</span><span style="color: #2E7D32; font-weight: 600;">{{t.live}}</span></div>
+            <div class="mono" style="display: flex; justify-content: space-between; padding: 10px 14px; border-top: 1px solid #F0EEEA;"><span>A-201 · F3</span><span style="color: #6B6964;">{{t.vendu}}</span></div>
+            <div class="mono" style="display: flex; justify-content: space-between; padding: 10px 14px; border-top: 1px solid #F0EEEA; background: #F2F8F2;"><span>A-203 · F3</span><span style="color: #1E5B22; font-weight: 600;">{{t.dispo}}</span></div>
+            <div class="mono" style="display: flex; justify-content: space-between; padding: 10px 14px; border-top: 1px solid #F0EEEA;"><span>A-204 · F4</span><span style="color: #7A4A00;">{{t.option}}</span></div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <h3 style="margin: 0; font-size: 28px; font-weight: 400; letter-spacing: -0.02em;">{{t.c1h}}</h3>
+            <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B6964;">{{t.c1p}}</p>
+          </div>
+        </article>
+
+        <article class="card" style="padding: 32px; display: flex; flex-direction: column; gap: 24px;">
+          <div style="height: 166px; border-radius: 14px; background: #1A1815; color: #E6DFD0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; font-size: 13px;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#D9B865" stroke-width="1.5" aria-hidden="true"><ellipse cx="12" cy="12" rx="9" ry="4"/><path d="M12 3v18M3 12h2M19 12h2"/></svg>
+            <span>{{t.c2img}}</span>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <h3 style="margin: 0; font-size: 28px; font-weight: 400; letter-spacing: -0.02em;">{{t.c2h}}</h3>
+            <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B6964;">{{t.c2p}}</p>
+          </div>
+        </article>
+
+        <article class="card" style="padding: 32px; display: flex; flex-direction: column; gap: 24px;">
+          <div style="border: 1px solid #ECEAE5; border-radius: 14px; overflow: hidden; font-size: 13px;">
+            <div style="display: flex; justify-content: space-between; padding: 10px 14px; background: #FAF9F6; color: #6B6964;"><span>{{t.c3head}}</span><span style="color: #2E7D32; font-weight: 600;">{{t.ajour}}</span></div>
+            <div class="mono" style="display: flex; justify-content: space-between; padding: 10px 14px; border-top: 1px solid #F0EEEA;"><span>{{t.resa}}</span><span><bdi dir="ltr">1 900 000</bdi> {{t.da}}</span></div>
+            <div class="mono" style="display: flex; justify-content: space-between; padding: 10px 14px; border-top: 1px solid #F0EEEA;"><span>{{t.mens}}</span><span><bdi dir="ltr">316 667</bdi> {{t.da}}</span></div>
+            <div class="mono" style="display: flex; justify-content: space-between; padding: 10px 14px; border-top: 1px solid #F0EEEA; background: #FAF9F6; font-weight: 600;"><span>{{t.total}}</span><span><bdi dir="ltr">9 500 000</bdi> {{t.da}}</span></div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <h3 style="margin: 0; font-size: 28px; font-weight: 400; letter-spacing: -0.02em;">{{t.c3h}}</h3>
+            <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B6964;">{{t.c3p}}</p>
+          </div>
+        </article>
+
+        <article class="card" style="padding: 32px; display: flex; flex-direction: column; gap: 24px;">
+          <div style="border: 1px solid #ECEAE5; border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 14px; font-size: 13px;">
+            <div style="display: flex; justify-content: space-between;"><span style="color: #6B6964;">{{t.c4lab}}</span><strong class="mono">[XX] %</strong></div>
+            <div style="height: 8px; background: #EEEDEA; border-radius: 4px;"><div style="width: 58%; height: 8px; background: #C9A24A; border-radius: 4px;"></div></div>
+            <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px;"><div class="ph" style="height: 62px; border-radius: 8px; font-size: 11px; padding: 4px;">{{t.mois}}</div><div class="ph" style="height: 62px; border-radius: 8px; font-size: 11px; padding: 4px;">{{t.mois}}</div><div class="ph" style="height: 62px; border-radius: 8px; font-size: 11px; padding: 4px;">{{t.mois}}</div></div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px;">
+            <h3 style="margin: 0; font-size: 28px; font-weight: 400; letter-spacing: -0.02em;">{{t.c4h}}</h3>
+            <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B6964;">{{t.c4p}}</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="visite" aria-labelledby="ecran-titre" style="position: relative; overflow: hidden; background: #0A0A0A; color: #FFFFFF; padding: 120px 24px 0;">
+    <div aria-hidden="true" style="position: absolute; left: 50%; top: 52%; width: 1100px; height: 700px; transform: translate(-50%, -20%); background: radial-gradient(closest-side, rgba(201,162,74,0.32), rgba(201,162,74,0));"></div>
+    <span class="speck" style="left: 12%; top: 18%;"></span><span class="speck" style="left: 22%; top: 46%;"></span><span class="speck" style="left: 78%; top: 22%;"></span><span class="speck" style="left: 88%; top: 52%;"></span><span class="speck" style="left: 64%; top: 12%;"></span><span class="speck" style="left: 36%; top: 30%;"></span>
+    <div style="position: relative; max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center;">
+      <p class="eyebrow" style="color: #A8A399;">{{t.visiteEy}}</p>
+      <h2 id="ecran-titre" style="margin: 0; font-size: 56px; line-height: 1.06; font-weight: 300; letter-spacing: -0.03em;">{{t.visiteHa}}<br>{{t.visiteHb}}</h2>
+      <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #B9B3A7; max-width: 560px;">{{t.visiteP}}</p>
+      <div dir="ltr" style="position: relative; width: 100%; max-width: 980px; margin-top: 48px; height: min(470px, 90vw);">
+        <div style="position: absolute; left: 6%; right: 14%; top: 0; bottom: 0; border-radius: 18px 18px 0 0; border: 1px solid #3A352C; border-bottom: 0; background: #16140F; padding: 14px 14px 0; box-sizing: border-box;">
+          <div style="display: flex; gap: 6px; margin-bottom: 12px;"><span style="width: 10px; height: 10px; border-radius: 5px; background: #3A352C;"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: #3A352C;"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: #3A352C;"></span></div>
+          <div class="ph" dir="{{dir}}" style="height: calc(100% - 22px); border-radius: 10px 10px 0 0; background: #24211B; color: #CFC6B4;">{{t.cap1}}</div>
+        </div>
+        <div style="position: absolute; right: 4%; bottom: -30px; width: 210px; height: 400px; border-radius: 34px; border: 6px solid #2A2620; background: #16140F; padding: 10px; box-sizing: border-box; box-shadow: 0 30px 60px rgba(0,0,0,0.5);">
+          <div class="ph" dir="{{dir}}" style="height: 100%; border-radius: 24px; background: #24211B; color: #CFC6B4; font-size: 12px;">{{t.cap2}}</div>
+        </div>
+        <span dir="{{dir}}" style="position: absolute; left: 0; top: 70px; display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #FFFFFF; color: #111111; font-size: 13px; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,0.35);"><span style="width: 8px; height: 8px; border-radius: 4px; background: #2E7D32;"></span>{{t.tag1}}</span>
+        <span dir="{{dir}}" style="position: absolute; left: 34%; bottom: 40px; display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #C9A24A; color: #111111; font-size: 13px; font-weight: 600; box-shadow: 0 10px 30px rgba(0,0,0,0.35);">{{t.tag2}}</span>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="compare-titre" class="sec" style="background: #0A0A0A; color: #FFFFFF; padding: 120px 24px;">
+    <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px;">
+      <h2 id="compare-titre" style="margin: 0; font-size: 44px; font-weight: 300; letter-spacing: -0.03em; max-width: 720px;">{{t.cmpH}}</h2>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 20px;">
+        <div style="border: 1px solid #2A2620; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px; background: #121110;">
+          <strong style="font-size: 15px; color: #A8A399; font-weight: 500;">{{t.oldT}}</strong>
+          <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px; color: #B9B3A7;">
+            <li>{{t.o1}}</li>
+            <li>{{t.o2}}</li>
+            <li>{{t.o3}}</li>
+          </ul>
+        </div>
+        <div style="border: 1px solid #5A4C33; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 14px; background: linear-gradient(180deg, #1B1812, #121110);">
+          <strong style="font-size: 15px; color: #D9B865; font-weight: 600;">{{t.newT}}</strong>
+          <ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px; color: #F2EBDD;">
+            <li>{{t.n1}}</li>
+            <li>{{t.n2}}</li>
+            <li>{{t.n3}}</li>
+          </ul>
+          <a class="pill pill-gold" href="Projet.dc.html" style="align-self: flex-start; margin-top: 8px;">{{t.cmpCta}}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="projets-titre" class="sec" style="padding: 112px 24px;">
+    <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px;">
+      <p class="eyebrow">{{t.projEy}}</p>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px;">
+        <h2 id="projets-titre" style="margin: 0; font-size: 56px; line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; color: #2A2826;">{{t.projH}}</h2>
+        <a href="Projet.dc.html" style="font-weight: 600; font-size: 15px; padding: 12px 0;">{{t.all}}</a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px; margin-top: 20px;">
+        <sc-for list="{{ residences }}" as="r" hint-placeholder-count="3">
+          <a href="Projet.dc.html" class="card" style="overflow: hidden; text-decoration: none; color: #111111; display: flex; flex-direction: column;">
+            <div class="ph" style="height: 240px;">{{r.rendu}}</div>
+            <div style="padding: 24px; display: flex; flex-direction: column; gap: 10px;">
+              <h3 style="margin: 0; font-size: 24px; font-weight: 400; letter-spacing: -0.02em;">{{r.nom}}</h3>
+              <p style="margin: 0; color: #6B6964; font-size: 15px;">{{r.lieu}}</p>
+              <div style="height: 6px; background: #EEEDEA; border-radius: 3px;"><div style="width: {{r.pct}}; height: 6px; background: #C9A24A; border-radius: 3px;"></div></div>
+              <div style="display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: #6B6964;"><span>{{r.etat}}</span><span>{{t.des}} <strong style="color: #111111;">{{t.prix}}</strong></span></div>
+            </div>
+          </a>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="diaspora" aria-labelledby="diaspora-titre" class="sec" style="background: #F7F6F3; padding: 112px 24px;">
+    <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center;">
+      <div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px;">
+        <p class="eyebrow">{{t.diaEy}}</p>
+        <h2 id="diaspora-titre" style="margin: 0; font-size: 52px; line-height: 1.06; font-weight: 300; letter-spacing: -0.03em; color: #2A2826;">{{t.diaH}}</h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #6B6964;">{{t.diaP}}</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px;"><a class="pill pill-dark" href="#contact">{{t.diaB1}}</a><a class="pill pill-light" href="#contact">{{t.diaB2}}</a></div>
+      </div>
+      <div class="card ph" style="flex: 1 1 420px; min-width: 0; height: 380px; background: #EEEDEA;">{{t.diaPhoto}}</div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-titre" class="sec" style="position: relative; overflow: hidden; padding: 128px 24px;">
+    <div class="mist" aria-hidden="true" style="opacity: 0.7;"></div>
+    <div style="position: relative; max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center;">
+      <p class="eyebrow">{{t.contactEy}}</p>
+      <h2 id="contact-titre" style="margin: 0; font-size: 56px; line-height: 1.06; font-weight: 300; letter-spacing: -0.03em;">{{t.contactH}}</h2>
+      <form aria-label="{{t.formAria}}" class="card" style="width: 100%; padding: 12px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; box-shadow: 0 20px 50px rgba(17,17,17,0.10); margin-top: 12px; box-sizing: border-box;">
+        <label class="text-start" style="flex: 1 1 180px; display: flex; flex-direction: column; text-align: left; font-size: 12px; color: #6B6964; padding: 0 8px;">{{t.nom}}<input type="text" style="min-height: 36px; border: 0; font: inherit; font-size: 16px; color: #111111; outline-offset: 2px;"></label>
+        <label class="text-start" style="flex: 1 1 180px; display: flex; flex-direction: column; text-align: left; font-size: 12px; color: #6B6964; padding: 0 8px; border-inline-start: 1px solid #ECEAE5;">{{t.tel}}<input type="tel" dir="ltr" style="min-height: 36px; border: 0; font: inherit; font-size: 16px; color: #111111; outline-offset: 2px;"></label>
+        <button type="button" class="pill pill-dark">{{t.rappel}}</button>
+      </form>
+      <p style="margin: 0; font-size: 13px; color: #6B6964;">{{t.hours}}</p>
+    </div>
+  </section>
+
+  <footer style="border-top: 1px solid #ECEAE5; padding: 32px 24px;">
+    <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #6B6964;">
+      <span>Derriche Promotion · {{t.addr}}</span>
+      <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="#contact">{{t.ml}}</a><a href="#contact">{{t.conf}}</a><a href="EspaceClient.dc.html">{{t.espace}}</a></span>
+    </div>
+  </footer>
+
+  <a href="#contact" aria-label="{{t.wa}}" style="position: fixed; right: 24px; bottom: 24px; width: 58px; height: 58px; border-radius: 18px; background: #111111; color: #D9B865; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 30px rgba(0,0,0,0.25);">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3z"/><path d="M9 9.5c.5 2 2.5 4 4.5 4.6l1.3-1.2 2 1-1 2c-3.6 0-7.8-4.2-7.8-7.8l2-1 1 2z"/></svg>
+  </a>
+</div>
+</script>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":5200}}'>
+function lireLangue() { try { const v = window.localStorage.getItem('dp-lang'); return v === 'ar' || v === 'en' ? v : 'fr'; } catch (e) { return 'fr'; } }
+function garderLangue(l) { try { window.localStorage.setItem('dp-lang', l); } catch (e) {} }
+const T = {
+  fr: {
+    navAria: "Navigation principale", langAria: "Langue", atoutsAria: "Ce que vous trouvez sur le site", formAria: "Demande de rappel",
+    projets: "Projets", parcours: "Parcours", visite: "Visite 360°", diaspora: "Diaspora", contact: "Contact", espace: "Espace client", rdv: "Prendre RDV",
+    badge: "[XX] logements disponibles en ce moment",
+    h1a: "Visitez votre appartement", h1b: "avant qu'il soit construit.",
+    sub: "Plans 2D, visite 360° et disponibilité de chaque logement en temps réel. Réservez en ligne, suivez votre chantier depuis votre téléphone.",
+    cta1: "Choisir mon appartement", cta2: "Voir la visite 360°",
+    small: "Option gratuite 72 h · Réponse en moins de 2 h · Versements garantis FGCMPI",
+    a1: "Plan de masse en direct", a2: "Visite 360° et VR", a3: "Paiement échelonné", a4: "Garantie FGCMPI", a5: "Suivi de chantier mensuel", a6: "Visio pour la diaspora",
+    parcoursEy: "Votre parcours", parcoursH: "Du premier clic à la remise des clés",
+    parcoursP: "Tout se fait au même endroit : choisir, visiter, réserver, payer, suivre. Sans papier perdu, sans appel sans réponse.",
+    c1head: "Bloc A · 2e étage", live: "en direct", vendu: "Vendu", dispo: "Disponible", option: "Option",
+    c1h: "Choisissez sur le plan", c1p: "Bloc, étage, appartement : vous voyez en direct ce qui est libre, et son prix.",
+    c2img: "Séjour · glissez pour regarder autour", c2h: "Visitez en 360°", c2p: "En ligne, au bureau de vente avec un casque VR, ou sur le chantier.",
+    c3head: "Échéancier · lot A-203 (exemple)", ajour: "à jour", resa: "Réservation · 20 %", mens: "24 mensualités", total: "Total", da: "DA",
+    c3h: "Réservez et payez en plusieurs fois", c3p: "Option gratuite de 72 h, puis contrat chez le notaire et échéancier clair.",
+    c4lab: "Avancement du chantier", mois: "[mois]", c4h: "Suivez votre chantier", c4p: "Photos datées chaque mois, reçus et échéances dans votre espace client.",
+    visiteEy: "Visite virtuelle", visiteHa: "Toute la résidence,", visiteHb: "dans votre téléphone",
+    visiteP: "Plan de masse, plan coté, vue 3D et visite 360° : sur ordinateur, sur mobile, ou avec un casque au bureau de vente.",
+    cap1: "Capture : page projet avec plan de masse interactif", cap2: "Capture mobile : visite 360° du séjour",
+    tag1: "Lot A-203 · disponible", tag2: "Option posée · 72 h",
+    cmpH: "Acheter sur plan, sans le flou habituel",
+    oldT: "Achat sur plan classique", o1: "Un plan papier et une maquette au bureau", o2: "« Prix sur demande », disponibilités au téléphone", o3: "Peu de nouvelles du chantier entre deux versements",
+    newT: "Avec Derriche Promotion", n1: "Visite 360°, plan coté et vue 3D de chaque type", n2: "Prix affichés et disponibilité en temps réel", n3: "Photos datées du chantier chaque mois, échéancier en ligne",
+    cmpCta: "Voir les projets →",
+    projEy: "Nos projets", projH: "Résidences en cours", all: "Tous les projets →",
+    rendu: "Rendu 3D · Résidence", resName: "Nom de la résidence", lieu: "[Commune], [Wilaya]",
+    types: ["F2 à F5", "F3, F4, duplex", "F2 à F4, locaux"],
+    chantier: "Chantier [XX] % · livraison [T? 20??]", lancement: "Lancement · livraison [T? 20??]",
+    des: "dès", prix: "[prix] DA",
+    diaEy: "Diaspora", diaH: "Vous vivez à l'étranger ? Achetez sans vous déplacer.",
+    diaP: "Visite guidée en visio aux horaires de votre pays, signature par procuration consulaire, prix indicatif en euros.",
+    diaB1: "Réserver une visio", diaB2: "Guide de la procuration", diaPhoto: "Photo : famille en visio avec un conseiller (à fournir)",
+    contactEy: "Contact", contactH: "Un conseiller vous rappelle en moins de 2 heures",
+    nom: "Nom", tel: "Téléphone", rappel: "Être rappelé", hours: "Du samedi au jeudi, 8 h – 18 h · ou directement sur WhatsApp",
+    addr: "[adresse du bureau de vente] · [téléphone]", ml: "Mentions légales", conf: "Confidentialité", wa: "Écrire sur WhatsApp"
+  },
+  en: {
+    navAria: "Main navigation", langAria: "Language", atoutsAria: "What you will find on the site", formAria: "Callback request",
+    projets: "Projects", parcours: "How it works", visite: "360° tour", diaspora: "Diaspora", contact: "Contact", espace: "Client area", rdv: "Book a visit",
+    badge: "[XX] homes available right now",
+    h1a: "Tour your apartment", h1b: "before it is built.",
+    sub: "2D plans, 360° tour and real-time availability for every home. Book online and follow construction from your phone.",
+    cta1: "Choose my apartment", cta2: "Watch the 360° tour",
+    small: "Free 72-hour hold · Reply within 2 hours · Payments guaranteed by FGCMPI",
+    a1: "Live site plan", a2: "360° and VR tour", a3: "Instalment payments", a4: "FGCMPI guarantee", a5: "Monthly construction updates", a6: "Video calls for the diaspora",
+    parcoursEy: "Your journey", parcoursH: "From first click to handing over the keys",
+    parcoursP: "Everything in one place: choose, visit, book, pay, follow up. No lost paperwork, no unanswered calls.",
+    c1head: "Block A · 2nd floor", live: "live", vendu: "Sold", dispo: "Available", option: "On hold",
+    c1h: "Pick on the plan", c1p: "Block, floor, apartment: see live what is free, and its price.",
+    c2img: "Living room · drag to look around", c2h: "Tour in 360°", c2p: "Online, at the sales office with a VR headset, or on site.",
+    c3head: "Payment plan · unit A-203 (example)", ajour: "up to date", resa: "Booking · 20%", mens: "24 monthly payments", total: "Total", da: "DZD",
+    c3h: "Book and pay in instalments", c3p: "Free 72-hour hold, then a notarised contract and a clear payment plan.",
+    c4lab: "Construction progress", mois: "[month]", c4h: "Follow construction", c4p: "Dated photos every month, receipts and due dates in your client area.",
+    visiteEy: "Virtual tour", visiteHa: "The whole residence,", visiteHb: "on your phone",
+    visiteP: "Site plan, floor plan, 3D view and 360° tour: on a computer, on mobile, or with a headset at the sales office.",
+    cap1: "Screenshot: project page with interactive site plan", cap2: "Mobile screenshot: 360° tour of the living room",
+    tag1: "Unit A-203 · available", tag2: "Hold placed · 72 h",
+    cmpH: "Buying off-plan, without the usual guesswork",
+    oldT: "Traditional off-plan purchase", o1: "A paper plan and a scale model at the office", o2: "“Price on request”, availability by phone", o3: "Little news from the site between payments",
+    newT: "With Derriche Promotion", n1: "360° tour, floor plan and 3D view of every type", n2: "Prices shown and real-time availability", n3: "Dated site photos every month, payment plan online",
+    cmpCta: "See the projects →",
+    projEy: "Our projects", projH: "Current residences", all: "All projects →",
+    rendu: "3D render · Residence", resName: "Residence name", lieu: "[Town], [Province]",
+    types: ["F2 to F5", "F3, F4, duplex", "F2 to F4, commercial units"],
+    chantier: "Construction [XX]% · delivery [Q? 20??]", lancement: "Launch · delivery [Q? 20??]",
+    des: "from", prix: "[price] DZD",
+    diaEy: "Diaspora", diaH: "Living abroad? Buy without travelling.",
+    diaP: "Guided video tour at times that suit your country, signing by consular power of attorney, indicative price in euros.",
+    diaB1: "Book a video call", diaB2: "Power of attorney guide", diaPhoto: "Photo: family on a video call with an advisor (to be supplied)",
+    contactEy: "Contact", contactH: "An advisor calls you back within 2 hours",
+    nom: "Name", tel: "Phone", rappel: "Call me back", hours: "Saturday to Thursday, 8 am – 6 pm · or directly on WhatsApp",
+    addr: "[sales office address] · [phone]", ml: "Legal notice", conf: "Privacy", wa: "Message us on WhatsApp"
+  },
+  ar: {
+    navAria: "القائمة الرئيسية", langAria: "اللغة", atoutsAria: "ما تجدونه في الموقع", formAria: "طلب معاودة الاتصال",
+    projets: "المشاريع", parcours: "المسار", visite: "جولة 360°", diaspora: "الجالية", contact: "اتصل بنا", espace: "فضاء الزبون", rdv: "احجز موعدًا",
+    badge: "[XX] مسكنًا متاحًا حاليًا",
+    h1a: "زوروا شقتكم", h1b: "قبل أن تُبنى.",
+    sub: "مخططات ثنائية الأبعاد، جولة 360° وتوفّر كل مسكن في الوقت الحقيقي. احجزوا عبر الإنترنت وتابعوا الأشغال من هاتفكم.",
+    cta1: "اختر شقتي", cta2: "شاهد جولة 360°",
+    small: "حجز مؤقت مجاني 72 ساعة · رد في أقل من ساعتين · دفعات مضمونة من FGCMPI",
+    a1: "مخطط الكتلة مباشرة", a2: "جولة 360° وواقع افتراضي", a3: "دفع بالتقسيط", a4: "ضمان FGCMPI", a5: "متابعة شهرية للأشغال", a6: "مكالمات فيديو للجالية",
+    parcoursEy: "مساركم", parcoursH: "من أول نقرة إلى تسليم المفاتيح",
+    parcoursP: "كل شيء في مكان واحد: الاختيار، الزيارة، الحجز، الدفع والمتابعة. دون أوراق ضائعة ودون مكالمات بلا رد.",
+    c1head: "العمارة A · الطابق 2", live: "مباشر", vendu: "مباع", dispo: "متاح", option: "حجز مؤقت",
+    c1h: "اختاروا على المخطط", c1p: "العمارة، الطابق، الشقة: ترون مباشرة ما هو متاح وسعره.",
+    c2img: "الصالون · اسحبوا للنظر حولكم", c2h: "زوروا بتقنية 360°", c2p: "عبر الإنترنت، في مكتب البيع بخوذة الواقع الافتراضي، أو في الورشة.",
+    c3head: "جدول الدفع · الشقة A-203 (مثال)", ajour: "محدّث", resa: "الحجز · 20 %", mens: "24 قسطًا شهريًا", total: "المجموع", da: "دج",
+    c3h: "احجزوا وادفعوا بالتقسيط", c3p: "حجز مؤقت مجاني لمدة 72 ساعة، ثم عقد لدى الموثّق وجدول دفع واضح.",
+    c4lab: "تقدّم الأشغال", mois: "[الشهر]", c4h: "تابعوا ورشتكم", c4p: "صور مؤرّخة كل شهر، ووصولات وآجال الدفع في فضاء الزبون.",
+    visiteEy: "الجولة الافتراضية", visiteHa: "الإقامة كاملة،", visiteHb: "في هاتفكم",
+    visiteP: "مخطط الكتلة، المخطط المفصّل، العرض ثلاثي الأبعاد وجولة 360°: على الحاسوب، على الهاتف، أو بخوذة في مكتب البيع.",
+    cap1: "لقطة: صفحة المشروع مع مخطط الكتلة التفاعلي", cap2: "لقطة الهاتف: جولة 360° في الصالون",
+    tag1: "الشقة A-203 · متاحة", tag2: "حجز مؤقت · 72 ساعة",
+    cmpH: "الشراء على المخطط، دون الغموض المعتاد",
+    oldT: "الشراء التقليدي على المخطط", o1: "مخطط ورقي ومجسّم في المكتب", o2: "«السعر عند الطلب» والتوفّر عبر الهاتف", o3: "أخبار قليلة عن الورشة بين دفعتين",
+    newT: "مع Derriche Promotion", n1: "جولة 360°، مخطط مفصّل وعرض ثلاثي الأبعاد لكل نوع", n2: "أسعار معلنة وتوفّر في الوقت الحقيقي", n3: "صور مؤرّخة للورشة كل شهر، وجدول الدفع عبر الإنترنت",
+    cmpCta: "شاهد المشاريع ←",
+    projEy: "مشاريعنا", projH: "الإقامات الجارية", all: "كل المشاريع ←",
+    rendu: "تصوّر ثلاثي الأبعاد · الإقامة", resName: "اسم الإقامة", lieu: "[البلدية]، [الولاية]",
+    types: ["من F2 إلى F5", "F3، F4، دوبلكس", "من F2 إلى F4، محلات"],
+    chantier: "الأشغال [XX] % · التسليم [الفصل ? 20??]", lancement: "الانطلاق · التسليم [الفصل ? 20??]",
+    des: "ابتداءً من", prix: "[السعر] دج",
+    diaEy: "الجالية", diaH: "تعيشون في الخارج؟ اشتروا دون أن تتنقّلوا.",
+    diaP: "زيارة موجّهة بالفيديو في أوقات تناسب بلدكم، توقيع بوكالة قنصلية، وسعر تقريبي باليورو.",
+    diaB1: "احجزوا مكالمة فيديو", diaB2: "دليل الوكالة", diaPhoto: "صورة: عائلة في مكالمة فيديو مع مستشار (تُقدَّم لاحقًا)",
+    contactEy: "اتصل بنا", contactH: "مستشار يتصل بكم في أقل من ساعتين",
+    nom: "الاسم", tel: "الهاتف", rappel: "اتصلوا بي", hours: "من السبت إلى الخميس، 8 سا – 18 سا · أو مباشرة عبر واتساب",
+    addr: "[عنوان مكتب البيع] · [الهاتف]", ml: "الإشعار القانوني", conf: "الخصوصية", wa: "راسلونا عبر واتساب"
+  }
+};
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { lang: lireLangue() };
+  }
+  renderVals() {
+    const lang = this.state.lang;
+    const t = T[lang];
+    const arFont = "'IBM Plex Sans Arabic', Inter, system-ui, sans-serif";
+    const langs = [['fr', 'FR'], ['ar', 'عربي'], ['en', 'EN']].map(([code, label]) => {
+      const on = code === lang;
+      return {
+        code, label, on: on ? 'true' : 'false',
+        fg: on ? '#111111' : '#6B6964', fw: on ? '700' : '500',
+        font: code === 'ar' ? arFont : 'Inter, sans-serif',
+        ring: on ? 'inset 0 0 0 1.5px #111111' : 'none',
+        pick: () => { garderLangue(code); this.setState({ lang: code }); }
+      };
+    });
+    const pcts = ['60%', '85%', '10%'];
+    const residences = [0, 1, 2].map((i) => ({
+      rendu: t.rendu + ' ' + (i + 1),
+      nom: '[' + t.resName + ' ' + (i + 1) + ']',
+      lieu: t.lieu + ' · ' + t.types[i],
+      pct: pcts[i],
+      etat: i === 2 ? t.lancement : t.chantier
+    }));
+    return {
+      menu: !!this.state.menu, menuFerme: !this.state.menu, menuAria: this.state.menu ? 'true' : 'false',
+      toggleMenu: () => this.setState({ menu: !this.state.menu }), closeMenu: () => this.setState({ menu: false }),
+      mlangs: langs.map((x) => Object.assign({}, x, { bg: x.on === 'true' ? '#111111' : '#FFFFFF', fg: x.on === 'true' ? '#FFFFFF' : '#111111', bd: x.on === 'true' ? '#111111' : '#E4E2DC' })),
+      t, langs, residences, lang,
+      dir: lang === 'ar' ? 'rtl' : 'ltr',
+      font: lang === 'ar' ? arFont : "Inter, 'IBM Plex Sans Arabic', system-ui, sans-serif"
+    };
+  }
+}
+</script>
+</body>
+</html>

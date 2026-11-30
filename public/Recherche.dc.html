@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recherche · Derriche Promotion</title>
+<link rel="icon" href="logo.jpg">
+<script src="dp-runtime.js" defer></script>
+</head>
+<body>
+<div id="app"></div>
+<script type="text/x-dp-template">
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#8A6A1F}a:hover{color:#5A430E}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;box-sizing:border-box}
+.btn-line{background:#FFFFFF;color:#111111;border:1px solid #E4E2DC;box-shadow:0 4px 14px rgba(17,17,17,0.06)}.btn-line:hover{background:#FAF9F6;color:#111111}
+.btn-gold{background:#C9A24A;color:#111111}.btn-gold:hover{background:#B38D36;color:#111111}
+.ph{display:flex;align-items:center;justify-content:center;background:#EEEDEA;color:#5E5C57;font-size:14px;text-align:center;padding:16px;box-sizing:border-box}
+.navlink{color:#5E5C57;text-decoration:none;font-size:14px;font-weight:500;padding:12px 2px}
+.navlink:hover{color:#111111}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:14px;color:#6B6964;margin:0}
+.eyebrow::before{content:"";width:32px;height:1px;background:#C9C6BE}
+.mono{font-family:'JetBrains Mono', ui-monospace, monospace}
+.chip{min-height:44px;padding:0 16px;border-radius:12px;font-family:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.card{background:#FFFFFF;border:1px solid #ECEAE5;border-radius:24px}
+.flabel{font-size:13px;font-weight:600;color:#3E3C38;margin:0}
+.lang{min-height:44px;min-width:44px;border:0;border-radius:10px;background:transparent;cursor:pointer;font-size:13px;padding:0 8px}
+.lang:hover{background:#F2F1ED}
+[dir=rtl] .flip{display:inline-block;transform:scaleX(-1)}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0 !important;font-weight:400 !important;line-height:1.3 !important}
+[dir=rtl] .mono{font-family:'IBM Plex Sans Arabic', ui-monospace, monospace}
+
+.burger{display:none;width:54px;height:54px;border-radius:16px;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto}
+.mmenu{display:none}
+.mlink{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 4px;border-bottom:1px solid #ECEAE5;color:#111111;text-decoration:none;font-size:18px;font-weight:400}
+.mlang{flex:1;min-height:44px;border-radius:12px;font-size:15px;font-weight:600;cursor:pointer}
+@media (max-width: 900px){
+  .nav-desk,.act-desk{display:none !important}
+  .burger{display:flex}
+  .mmenu{display:flex}
+  header.hd{flex-wrap:nowrap !important;justify-content:space-between;padding:0 !important}
+  .hd-mid{display:none !important}
+  h1{font-size:40px !important;line-height:1.1 !important}
+  h2{font-size:30px !important;line-height:1.15 !important}
+  .hero{min-height:0 !important}
+  .hero-inner{padding:120px 20px 32px !important}
+  .sec{padding-top:64px !important;padding-bottom:64px !important}
+  .etage{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px !important}
+  .etage>span:first-child{grid-column:1/-1;width:auto !important}
+  .lot{min-width:0 !important}
+  .row{display:grid !important;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px !important;padding:12px 16px !important}
+  .row>span{min-width:0 !important;text-align:start !important}
+  .row>span:nth-child(2),.row>span:nth-child(4){justify-self:end;text-align:end !important}
+  .avatar{display:none !important}
+  .lang{min-width:38px !important;padding:0 4px !important}
+  .toolbar{width:100%;justify-content:space-between}
+}
+
+header.hd{background:transparent !important;border:0 !important;box-shadow:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;padding:0 !important;gap:10px !important}
+.chipz{background:rgba(255,255,255,0.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid #ECEAE5;border-radius:16px;box-shadow:0 8px 24px rgba(17,17,17,0.08);box-sizing:border-box}
+</style>
+</helmet>
+<div dir="{{dir}}" lang="{{lang}}" style="font-family: {{font}}; color: #111111; width: 100%;">
+
+  <div style="position: sticky; top: 16px; z-index: 10; padding: 0 24px; height: 0;">
+    <header class="hd" style="max-width: 1160px; margin: 0 auto; background: rgba(255,255,255,0.82); backdrop-filter: blur(14px); border: 1px solid #ECEAE5; border-radius: 18px; box-shadow: 0 10px 30px rgba(17,17,17,0.08); padding: 8px 10px 8px 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px;">
+      <a class="chipz" href="Main.dc.html" dir="ltr" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #111111; padding: 6px 16px 6px 6px; min-height: 54px;">
+        <img src="logo.jpg" alt="Logo Derriche Promotion" style="width: 40px; height: 40px; border-radius: 10px; object-fit: cover; display: block;">
+        <span style="font-size: 19px; font-weight: 500; letter-spacing: -0.01em; font-family: Inter, sans-serif;">Derriche<span style="color: #8A6A1F;">Promotion</span></span>
+      </a>
+      <span class="nav-desk" style="flex: 1 1 0; display: flex; justify-content: center; min-width: 0;"><nav class="chipz" aria-label="{{t.navAria}}" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0 24px; padding: 2px 22px; min-height: 54px; align-items: center;">
+        <a class="navlink" href="Projet.dc.html">{{t.projets}}</a>
+        <a class="navlink" href="Recherche.dc.html" aria-current="page" style="color: #111111;">{{t.rechercher}}</a>
+        <a class="navlink" href="Main.dc.html#visite">{{t.visite}}</a>
+        <a class="navlink" href="Main.dc.html#diaspora">{{t.diaspora}}</a>
+        <a class="navlink" href="EspaceClient.dc.html">{{t.espace}}</a>
+      </nav></span>
+      <div class="act-desk" style="display: flex; align-items: center; gap: 10px;">
+        <div class="chipz" role="group" aria-label="{{t.langAria}}" dir="ltr" style="display: flex; gap: 2px; padding: 4px; min-height: 54px; align-items: center;">
+          <sc-for list="{{ langs }}" as="lg" hint-placeholder-count="3">
+            <button type="button" class="lang" lang="{{lg.code}}" aria-pressed="{{lg.on}}" onClick="{{ lg.pick }}" style="color: {{lg.fg}}; font-weight: {{lg.fw}}; font-family: {{lg.font}}; box-shadow: {{lg.ring}};">{{lg.label}}</button>
+          </sc-for>
+        </div>
+        <a class="btn btn-gold" href="Main.dc.html#contact" style="min-height: 54px; padding: 0 22px; border-radius: 16px; box-shadow: 0 8px 24px rgba(17,17,17,0.10);">{{t.rdv}}</a>
+      </div>
+      <button type="button" class="burger chipz" onClick="{{ toggleMenu }}" aria-expanded="{{menuAria}}" aria-label="Menu">
+        <sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></sc-if>
+        <sc-if value="{{ menuFerme }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></sc-if>
+      </button>
+    </header>
+    <sc-if value="{{ menu }}" hint-placeholder-val="{{ false }}">
+      <nav class="mmenu" aria-label="Menu" style="max-width: 1160px; margin: 8px auto 0; background: #FFFFFF; border: 1px solid #ECEAE5; border-radius: 18px; box-shadow: 0 20px 40px rgba(17,17,17,0.12); padding: 6px 18px 18px; flex-direction: column;">
+        <a class="mlink" href="Projet.dc.html" onClick="{{ closeMenu }}">{{t.projets}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="Recherche.dc.html" onClick="{{ closeMenu }}">{{t.rechercher}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="Main.dc.html#visite" onClick="{{ closeMenu }}">{{t.visite}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="Main.dc.html#diaspora" onClick="{{ closeMenu }}">{{t.diaspora}} <span class="flip" aria-hidden="true">→</span></a>
+        <a class="mlink" href="EspaceClient.dc.html" onClick="{{ closeMenu }}">{{t.espace}} <span class="flip" aria-hidden="true">→</span></a>
+        <div role="group" aria-label="{{t.langAria}}" dir="ltr" style="display: flex; gap: 8px; margin: 14px 0;">
+          <sc-for list="{{ mlangs }}" as="ml" hint-placeholder-count="3">
+            <button type="button" class="mlang" lang="{{ml.code}}" aria-pressed="{{ml.on}}" onClick="{{ ml.pick }}" style="border: 1px solid {{ml.bd}}; background: {{ml.bg}}; color: {{ml.fg}}; font-family: {{ml.font}};">{{ml.label}}</button>
+          </sc-for>
+        </div>
+        <a class="btn btn-gold" href="Main.dc.html#contact" onClick="{{ closeMenu }}" style="width: 100%;">{{t.rdv}}</a>
+      </nav>
+    </sc-if>
+  </div>
+
+  <section aria-labelledby="rech-titre" style="max-width: 1160px; margin: 0 auto; padding: 128px 24px 0; display: flex; flex-direction: column; gap: 14px;">
+    <p class="eyebrow">{{t.rechercher}}</p>
+    <h1 id="rech-titre" style="margin: 0; font-size: 60px; line-height: 1.04; font-weight: 300; letter-spacing: -0.035em;">{{t.h1}}</h1>
+    <p style="margin: 0; font-size: 18px; color: #6B6964;">{{t.sous}}</p>
+  </section>
+
+  <div style="max-width: 1160px; margin: 0 auto; padding: 32px 24px 96px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
+
+    <form aria-label="{{t.filtres}}" class="card" style="flex: 1 1 280px; min-width: 0; padding: 24px; display: flex; flex-direction: column; gap: 22px;">
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <p class="flabel">{{t.residence}}</p>
+        <div role="group" aria-label="{{t.residence}}" style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <sc-for list="{{ residences }}" as="r" hint-placeholder-count="4">
+            <button type="button" class="chip" aria-pressed="{{r.on}}" onClick="{{ r.pick }}" style="background: {{r.bg}}; color: {{r.fg}}; border: 1px solid {{r.bd}};">{{r.label}}</button>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <p class="flabel">{{t.typeLog}}</p>
+        <div role="group" aria-label="{{t.typeLog}}" style="display: flex; flex-wrap: wrap; gap: 8px;">
+          <sc-for list="{{ types }}" as="ty" hint-placeholder-count="5">
+            <button type="button" class="chip" aria-pressed="{{ty.on}}" onClick="{{ ty.pick }}" style="background: {{ty.bg}}; color: {{ty.fg}}; border: 1px solid {{ty.bd}};">{{ty.label}}</button>
+          </sc-for>
+        </div>
+      </div>
+      <label style="display: flex; flex-direction: column; gap: 10px;"><span class="flabel">{{t.budget}}</span>
+        <input type="text" inputmode="numeric" placeholder="{{t.budgetEx}}" style="min-height: 48px; border: 1px solid #E4E2DC; border-radius: 12px; padding: 0 14px; font: inherit; font-size: 15px;">
+      </label>
+      <label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 15px; cursor: pointer;">
+        <input type="checkbox" checked="{{ dispoSeul }}" onChange="{{ toggleDispo }}" style="width: 20px; height: 20px; accent-color: #111111;">
+        {{t.dispoSeul}}
+      </label>
+      <div style="border-top: 1px solid #ECEAE5; padding-top: 18px; display: flex; flex-direction: column; gap: 10px;">
+        <p style="margin: 0; font-size: 14px; color: #6B6964; line-height: 1.5;">{{t.alerteP}}</p>
+        <button type="button" class="btn btn-line">{{t.creerAlerte}}</button>
+      </div>
+    </form>
+
+    <div style="flex: 999 1 620px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;">
+        <p aria-live="polite" style="margin: 0; font-size: 15px; color: #3E3C38;"><strong class="mono">{{nb}}</strong> {{t.trouves}}</p>
+        <div class="toolbar" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+          <label style="display: flex; align-items: center; gap: 8px; font-size: 14px; color: #6B6964;">{{t.trier}}
+            <select style="min-height: 44px; border: 1px solid #E4E2DC; border-radius: 12px; padding: 0 12px; font: inherit; font-size: 14px; background: #FFFFFF; color: #111111;">
+              <sc-for list="{{ tris }}" as="o" hint-placeholder-count="4"><option>{{o.txt}}</option></sc-for>
+            </select>
+          </label>
+          <div role="group" aria-label="{{t.affichage}}" style="display: flex; border: 1px solid #E4E2DC; border-radius: 12px; overflow: hidden;">
+            <button type="button" aria-pressed="{{vueListe}}" onClick="{{ voirListe }}" style="min-height: 44px; padding: 0 14px; border: 0; font: inherit; font-size: 14px; font-weight: 600; background: {{btnListe.bg}}; color: {{btnListe.fg}}; cursor: pointer;">{{t.liste}}</button>
+            <button type="button" aria-pressed="{{vueCarte}}" onClick="{{ voirCarte }}" style="min-height: 44px; padding: 0 14px; border: 0; font: inherit; font-size: 14px; font-weight: 600; background: {{btnCarte.bg}}; color: {{btnCarte.fg}}; cursor: pointer;">{{t.carte}}</button>
+          </div>
+        </div>
+      </div>
+
+      <sc-if value="{{ carte }}" hint-placeholder-val="{{ false }}">
+        <div class="ph" style="height: 520px; border-radius: 24px;">{{t.carteP}}</div>
+      </sc-if>
+
+      <sc-if value="{{ liste }}" hint-placeholder-val="{{ true }}">
+        <sc-if value="{{ vide }}" hint-placeholder-val="{{ false }}">
+          <div class="card" style="padding: 40px; text-align: center; color: #6B6964; font-size: 16px;">{{t.vide}}</div>
+        </sc-if>
+        <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 16px;">
+          <sc-for list="{{ lots }}" as="l" hint-placeholder-count="6">
+            <article class="card" style="overflow: hidden; display: flex; flex-direction: column;">
+              <div class="ph" style="height: 150px; position: relative;">{{l.phLabel}}
+                <button type="button" onClick="{{ l.fav }}" aria-pressed="{{l.favOn}}" aria-label="{{l.favAria}}" style="position: absolute; top: 10px; inset-inline-end: 10px; width: 44px; height: 44px; border-radius: 12px; border: 1px solid #E4E2DC; background: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="{{l.favFill}}" stroke="#8A6A1F" stroke-width="1.8" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>
+                </button>
+              </div>
+              <div style="padding: 18px; display: flex; flex-direction: column; gap: 8px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px;">
+                  <strong style="font-size: 18px; font-weight: 500;">{{l.titre}}</strong>
+                  <span style="font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: {{l.sbg}}; color: {{l.sfg}};">{{l.statut}}</span>
+                </div>
+                <span style="font-size: 14px; color: #6B6964;">{{l.info}} · <span class="mono" dir="ltr">{{l.ref}}</span></span>
+                <div style="display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid #ECEAE5; padding-top: 10px; margin-top: 4px;">
+                  <span class="mono" style="font-size: 15px; font-weight: 500;">{{t.prix}}</span>
+                  <a href="Bien.dc.html" style="font-size: 14px; font-weight: 600; padding: 10px 0;">{{t.voirFiche}}</a>
+                </div>
+              </div>
+            </article>
+          </sc-for>
+        </div>
+      </sc-if>
+    </div>
+  </div>
+</div>
+</script>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2400}}'>
+const AR_FONT = "'IBM Plex Sans Arabic', Inter, system-ui, sans-serif";
+function lireLangue() { try { const v = window.localStorage.getItem('dp-lang'); return v === 'ar' || v === 'en' ? v : 'fr'; } catch (e) { return 'fr'; } }
+function garderLangue(l) { try { window.localStorage.setItem('dp-lang', l); } catch (e) {} }
+const T = {
+  fr: {
+    navAria: "Navigation principale", langAria: "Langue", projets: "Projets", rechercher: "Rechercher", visite: "Visite 360°", diaspora: "Diaspora", espace: "Espace client", rdv: "Prendre RDV",
+    h1: "Trouvez le logement qui vous ressemble", sous: "Tous les lots de toutes nos résidences, avec leur disponibilité en temps réel.",
+    filtres: "Filtres", residence: "Résidence", toutes: "Toutes", resNom: "Résidence", typeLog: "Type de logement", tous: "Tous",
+    budget: "Budget maximum", budgetEx: "ex. 12 000 000 DA", dispoSeul: "Disponibles uniquement",
+    alerteP: "Rien ne correspond ? Recevez une alerte WhatsApp dès qu'un logement de ce type se libère.", creerAlerte: "Créer une alerte",
+    trouves: "logements trouvés", trier: "Trier", tris: ["Prix croissant", "Surface", "Étage", "Livraison la plus proche"],
+    affichage: "Affichage", liste: "Liste", carte: "Carte", carteP: "Carte OpenStreetMap : une épingle par résidence, avec le nombre de logements disponibles",
+    vide: "Aucun logement ne correspond à ces filtres. Élargissez la recherche ou créez une alerte.",
+    plan: "Plan", bloc: "Bloc", prix: "[prix] DA", voirFiche: "Voir la fiche →", favAria: "Ajouter aux favoris :",
+    st: ["Disponible", "Option", "Vendu", "Réservé"], etage: (f) => f === 1 ? "1er étage" : f + "e étage"
+  },
+  en: {
+    navAria: "Main navigation", langAria: "Language", projets: "Projects", rechercher: "Search", visite: "360° tour", diaspora: "Diaspora", espace: "Client area", rdv: "Book a visit",
+    h1: "Find the home that suits you", sous: "Every unit in all our residences, with real-time availability.",
+    filtres: "Filters", residence: "Residence", toutes: "All", resNom: "Residence", typeLog: "Home type", tous: "All",
+    budget: "Maximum budget", budgetEx: "e.g. 12,000,000 DZD", dispoSeul: "Available only",
+    alerteP: "Nothing matches? Get a WhatsApp alert as soon as a home of this type becomes free.", creerAlerte: "Create an alert",
+    trouves: "homes found", trier: "Sort", tris: ["Lowest price", "Area", "Floor", "Earliest delivery"],
+    affichage: "View", liste: "List", carte: "Map", carteP: "OpenStreetMap map: one pin per residence, with the number of available homes",
+    vide: "No home matches these filters. Widen your search or create an alert.",
+    plan: "Plan", bloc: "Block", prix: "[price] DZD", voirFiche: "See details →", favAria: "Add to favourites:",
+    st: ["Available", "On hold", "Sold", "Reserved"], etage: (f) => ["", "1st", "2nd", "3rd", "4th", "5th"][f] + " floor"
+  },
+  ar: {
+    navAria: "القائمة الرئيسية", langAria: "اللغة", projets: "المشاريع", rechercher: "البحث", visite: "جولة 360°", diaspora: "الجالية", espace: "فضاء الزبون", rdv: "احجز موعدًا",
+    h1: "اعثروا على المسكن الذي يناسبكم", sous: "كل شقق إقاماتنا، مع توفّرها في الوقت الحقيقي.",
+    filtres: "عوامل التصفية", residence: "الإقامة", toutes: "الكل", resNom: "الإقامة", typeLog: "نوع المسكن", tous: "الكل",
+    budget: "الميزانية القصوى", budgetEx: "مثلًا 12 000 000 دج", dispoSeul: "المتاحة فقط",
+    alerteP: "لا شيء يناسبكم؟ احصلوا على تنبيه عبر واتساب فور توفّر مسكن من هذا النوع.", creerAlerte: "إنشاء تنبيه",
+    trouves: "مسكنًا", trier: "ترتيب", tris: ["الأقل سعرًا", "المساحة", "الطابق", "أقرب تسليم"],
+    affichage: "طريقة العرض", liste: "قائمة", carte: "خريطة", carteP: "خريطة OpenStreetMap: دبوس لكل إقامة مع عدد المساكن المتاحة",
+    vide: "لا يوجد مسكن يطابق هذه الاختيارات. وسّعوا البحث أو أنشئوا تنبيهًا.",
+    plan: "مخطط", bloc: "العمارة", prix: "[السعر] دج", voirFiche: "عرض البطاقة ←", favAria: "إضافة إلى المفضّلة:",
+    st: ["متاح", "حجز مؤقت", "مباع", "محجوز"], etage: (f) => "الطابق " + f
+  }
+};
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { res: 0, type: 'Tous', dispo: true, vue: 'liste', favs: {}, lang: lireLangue() };
+  }
+  renderVals() {
+    const lang = this.state.lang;
+    const t = T[lang];
+    const langs = [['fr', 'FR'], ['ar', 'عربي'], ['en', 'EN']].map(([code, label]) => {
+      const on = code === lang;
+      return { code, label, on: on ? 'true' : 'false', fg: on ? '#111111' : '#6B6964', fw: on ? '700' : '500', font: code === 'ar' ? AR_FONT : 'Inter, sans-serif', ring: on ? 'inset 0 0 0 1.5px #111111' : 'none', pick: () => { garderLangue(code); this.setState({ lang: code }); } };
+    });
+    const typesL = ['F2', 'F3', 'F4', 'F5'];
+    const statuts = [[0, '#E3F1E4', '#1E5B22'], [1, '#FDF0DC', '#7A4A00'], [0, '#E3F1E4', '#1E5B22'], [2, '#3B3B3B', '#FFFFFF'], [0, '#E3F1E4', '#1E5B22'], [3, '#D9D4CA', '#3B362D']];
+    const tous = [];
+    for (let i = 0; i < 18; i++) {
+      const r = (i % 3) + 1;
+      const ty = typesL[(i * 3 + Math.floor(i / 2)) % 4];
+      const bloc = ['A', 'B', 'C'][(i * 5) % 3];
+      const f = (i % 5) + 1;
+      const st = statuts[i % 6];
+      const ref = bloc + '-' + f + '0' + ((i % 4) + 1);
+      tous.push({ r, ty, bloc, f, st, ref, id: r + ref });
+    }
+    const s = this.state;
+    const chip = (on) => ({ bg: on ? '#111111' : '#FFFFFF', fg: on ? '#FFFFFF' : '#3E3C38', bd: on ? '#111111' : '#E4E2DC', on: on ? 'true' : 'false' });
+    const residences = [0, 1, 2, 3].map((n) => ({ label: n === 0 ? t.toutes : '[' + t.resNom + ' ' + n + ']', ...chip(s.res === n), pick: () => this.setState({ res: n }) }));
+    const types = ['Tous'].concat(typesL).map((n) => ({ label: n === 'Tous' ? t.tous : n, ...chip(s.type === n), pick: () => this.setState({ type: n }) }));
+    const lots = tous
+      .filter((x) => s.res === 0 || x.r === s.res)
+      .filter((x) => s.type === 'Tous' || x.ty === s.type)
+      .filter((x) => !s.dispo || x.st[0] === 0)
+      .map((x) => {
+        const favOn = !!s.favs[x.id];
+        return {
+          ref: x.ref, phLabel: t.plan + ' ' + x.ty + ' · ' + x.ref,
+          titre: x.ty + ' · ' + t.etage(x.f),
+          info: '[' + t.resNom + ' ' + x.r + '] · ' + t.bloc + ' ' + x.bloc,
+          statut: t.st[x.st[0]], sbg: x.st[1], sfg: x.st[2],
+          favAria: t.favAria + ' ' + x.ref,
+          favOn: favOn ? 'true' : 'false', favFill: favOn ? '#C9A24A' : 'none',
+          fav: () => this.setState({ favs: Object.assign({}, s.favs, { [x.id]: !favOn }) })
+        };
+      });
+    const vl = s.vue === 'liste';
+    return {
+      menu: !!this.state.menu, menuFerme: !this.state.menu, menuAria: this.state.menu ? 'true' : 'false',
+      toggleMenu: () => this.setState({ menu: !this.state.menu }), closeMenu: () => this.setState({ menu: false }),
+      mlangs: langs.map((x) => Object.assign({}, x, { bg: x.on === 'true' ? '#111111' : '#FFFFFF', fg: x.on === 'true' ? '#FFFFFF' : '#111111', bd: x.on === 'true' ? '#111111' : '#E4E2DC' })),
+      t, langs, lang,
+      dir: lang === 'ar' ? 'rtl' : 'ltr',
+      font: lang === 'ar' ? AR_FONT : "Inter, 'IBM Plex Sans Arabic', system-ui, sans-serif",
+      tris: t.tris.map((x) => ({ txt: x })),
+      residences, types, lots, nb: lots.length, vide: lots.length === 0,
+      dispoSeul: s.dispo, toggleDispo: () => this.setState({ dispo: !s.dispo }),
+      liste: vl, carte: !vl, vueListe: vl ? 'true' : 'false', vueCarte: vl ? 'false' : 'true',
+      btnListe: { bg: vl ? '#111111' : '#FFFFFF', fg: vl ? '#FFFFFF' : '#3E3C38' },
+      btnCarte: { bg: vl ? '#FFFFFF' : '#111111', fg: vl ? '#3E3C38' : '#FFFFFF' },
+      voirListe: () => this.setState({ vue: 'liste' }), voirCarte: () => this.setState({ vue: 'carte' })
+    };
+  }
+}
+</script>
+</body>
+</html>
