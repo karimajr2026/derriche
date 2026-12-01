@@ -1,4 +1,4 @@
-# Derriche Promotion — maquettes du site
+# Deriche Promotion — maquettes du site
 
 Site statique de présentation des maquettes : accueil, page projet, fiche appartement, recherche, espace client, et leurs versions mobiles. Disponible en français, arabe et anglais.
 

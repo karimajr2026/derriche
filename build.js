@@ -15,7 +15,7 @@ if (logo) fs.copyFileSync(logo, path.join(out, 'logo.jpg'));
 const pages = fs.readdirSync(src).filter((f) => f.endsWith('.dc.html'));
 for (const file of pages) {
   const s = fs.readFileSync(path.join(src, file), 'utf8');
-  const title = (s.match(/<title>([\s\S]*?)<\/title>/) || [, 'Derriche Promotion'])[1];
+  const title = (s.match(/<title>([\s\S]*?)<\/title>/) || [, 'Deriche Promotion'])[1];
   const lang = (s.match(/<html lang="([^"]+)"/) || [, 'fr'])[1];
   const a = s.indexOf('<x-dc>');
   const b = s.lastIndexOf('</x-dc>');

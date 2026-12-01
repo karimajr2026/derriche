@@ -1,5 +1,5 @@
 /*
- * dp-runtime.js — petit moteur d'affichage des maquettes Derriche Promotion.
+ * dp-runtime.js — petit moteur d'affichage des maquettes Deriche Promotion.
  *
  * Chaque page contient :
  *   - un modèle HTML dans <script type="text/x-dp-template"> avec des trous {{ chemin }},
