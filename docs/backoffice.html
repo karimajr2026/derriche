@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Back-office · Deriche Promotion</title>
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="backoffice.css">
+<script src="backoffice.js" defer></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side">
+    <a class="brand" href="#/tableau">
+      <img src="logo.jpg" alt="">
+      <span><b>Deriche Promotion</b><span>Back-office</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Modules"></nav>
+    <div class="side-foot">
+      <a href="index.html">← Retour au site public</a>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="row">
+        <button type="button" class="btn sm menu-btn" id="menuBtn" aria-controls="side" aria-expanded="false">Menu</button>
+        <strong id="pageTitle">Tableau de bord</strong>
+      </div>
+      <div class="who">
+        <label class="small muted" for="userSel">Connecté en tant que</label>
+        <select id="userSel" style="width:auto"></select>
+      </div>
+    </header>
+    <div class="demo">Démonstration : les données sont fictives et restent dans ce navigateur. Changez d'utilisateur en haut à droite pour voir ce que voit chaque rôle.</div>
+    <main class="content" id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div id="modalRoot"></div>
+<noscript><p style="padding:24px">Le back-office a besoin de JavaScript.</p></noscript>
+</body>
+</html>
