@@ -1,5 +1,9 @@
 # Deriche Promotion — maquettes du site
 
+> **Le site a déménagé sur https://deriche-promotion.vercel.app** (site public + espace admin, dépôt `derriche-logiciel`).
+> `docs/` ne contient plus que des redirections, générées par `node redirect.js` : chaque ancienne page renvoie vers son équivalent.
+> Les maquettes restent dans l'historique git ; `node build.js` les régénère si besoin (ce qui annule les redirections).
+
 Site statique de présentation des maquettes : accueil, page projet, fiche appartement, recherche, espace client, et leurs versions mobiles. Disponible en français, arabe et anglais.
 
 ## Contenu
