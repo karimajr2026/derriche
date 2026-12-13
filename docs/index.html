@@ -302,7 +302,7 @@ header.hd{background:transparent !important;border:0 !important;box-shadow:none 
   <footer style="border-top: 1px solid #ECEAE5; padding: 32px 24px;">
     <div style="max-width: 1160px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px; color: #6B6964;">
       <span>Deriche Promotion · {{t.addr}}</span>
-      <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="#contact">{{t.ml}}</a><a href="#contact">{{t.conf}}</a><a href="EspaceClient.dc.html">{{t.espace}}</a></span>
+      <span style="display: flex; gap: 20px; flex-wrap: wrap;"><a href="#contact">{{t.ml}}</a><a href="#contact">{{t.conf}}</a><a href="EspaceClient.dc.html">{{t.espace}}</a><a href="backoffice.html">{{t.pro}}</a></span>
     </div>
   </footer>
 
@@ -317,7 +317,7 @@ function garderLangue(l) { try { window.localStorage.setItem('dp-lang', l); } ca
 const T = {
   fr: {
     navAria: "Navigation principale", langAria: "Langue", atoutsAria: "Ce que vous trouvez sur le site", formAria: "Demande de rappel",
-    projets: "Projets", parcours: "Parcours", visite: "Visite 360°", diaspora: "Diaspora", contact: "Contact", espace: "Espace client", rdv: "Prendre RDV",
+    projets: "Projets", parcours: "Parcours", visite: "Visite 360°", diaspora: "Diaspora", contact: "Contact", espace: "Espace client", pro: "Espace pro", rdv: "Prendre RDV",
     badge: "[XX] logements disponibles en ce moment",
     h1a: "Visitez votre appartement", h1b: "avant qu'il soit construit.",
     sub: "Plans 2D, visite 360° et disponibilité de chaque logement en temps réel. Réservez en ligne, suivez votre chantier depuis votre téléphone.",
@@ -354,7 +354,7 @@ const T = {
   },
   en: {
     navAria: "Main navigation", langAria: "Language", atoutsAria: "What you will find on the site", formAria: "Callback request",
-    projets: "Projects", parcours: "How it works", visite: "360° tour", diaspora: "Diaspora", contact: "Contact", espace: "Client area", rdv: "Book a visit",
+    projets: "Projects", parcours: "How it works", visite: "360° tour", diaspora: "Diaspora", contact: "Contact", espace: "Client area", pro: "Staff area", rdv: "Book a visit",
     badge: "[XX] homes available right now",
     h1a: "Tour your apartment", h1b: "before it is built.",
     sub: "2D plans, 360° tour and real-time availability for every home. Book online and follow construction from your phone.",
@@ -391,7 +391,7 @@ const T = {
   },
   ar: {
     navAria: "القائمة الرئيسية", langAria: "اللغة", atoutsAria: "ما تجدونه في الموقع", formAria: "طلب معاودة الاتصال",
-    projets: "المشاريع", parcours: "المسار", visite: "جولة 360°", diaspora: "الجالية", contact: "اتصل بنا", espace: "فضاء الزبون", rdv: "احجز موعدًا",
+    projets: "المشاريع", parcours: "المسار", visite: "جولة 360°", diaspora: "الجالية", contact: "اتصل بنا", espace: "فضاء الزبون", pro: "فضاء المهنيين", rdv: "احجز موعدًا",
     badge: "[XX] مسكنًا متاحًا حاليًا",
     h1a: "زوروا شقتكم", h1b: "قبل أن تُبنى.",
     sub: "مخططات ثنائية الأبعاد، جولة 360° وتوفّر كل مسكن في الوقت الحقيقي. احجزوا عبر الإنترنت وتابعوا الأشغال من هاتفكم.",
